@@ -1,5 +1,8 @@
 # Das Archiv der #Aufwachfrage
 
+- *Neu:*  [Memory Lane: Welche Aufwachfragen gab es zum heutigen Datum in den vergangenen Jahren?](https://kosmonautica.github.io/aufwachfragedestages/historylane.html)
+- *Neu:* [Zufällige Aufwachfrage aus dem Archiv](https://kosmonautica.github.io/aufwachfragedestages/index.html)
+
 ### Was sind #Aufwachfragen?
 Das sind Fragen, die früh am Morgen zum Nachdenken und zum Reflektieren einladen.
 
@@ -29,9 +32,6 @@ Feedback und Ideen sehr gerne an Udo via [LinkedIn](https://www.linkedin.com/in/
 ---
 
 ## Archiv aller bisherigen Aufwachfragen
-
-- *Neu:*  [Memory Lane: Welche Aufwachfragen gab es zum heutigen Datum in den vergangenen Jahren?](https://kosmonautica.github.io/aufwachfragedestages/historylane.html)
-- *Neu:* [Zufällige Aufwachfrage aus dem Archiv](https://kosmonautica.github.io/aufwachfragedestages/index.html)
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
