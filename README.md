@@ -69,7 +69,51 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
+|24.11.2026|#Aufwachfrage: Wie oft bzw. wie intensiv stöberst du in deinen alten Fotos?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7530879668695195648)|
+|23.11.2026|#Aufwachfrage: Was macht Appelle wirkungslos?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7530517592021569537)|
+|20.11.2026|#Aufwachfrage: Wie findest du raus, ob dir vergeben wurde?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7529422385985380352)|
+|19.11.2026|#Aufwachfrage: Auf welchem Auge bist du im Job bzw. privat manchmal blind?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7529070701308231680)|
+|18.11.2026|#Aufwachfrage: Warum sind wir als Gesellschaft so fasziniert von Gewalt, Drogen und Kriminalität, dass die Unterhaltungsbranche damit so viel Geld verdienen kann?<br><br>PS: Die Sicht von GTA-Fans auf die Frage interessiert mich besonders.|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7528706639240257536)|
+|17.11.2026|#Aufwachfrage: Was prokrastinierst du?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7528336979671949313)|
+|16.11.2026|#Aufwachfrage: Was sollte ich den Teilnehmenden meines Scrum-Refresher-Trainings diese Woche unbedingt sagen?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7527985013745831937)|
+|13.11.2026|#Aufwachfrage: Was sind Alltagsbeispiele absurder Preise, die du aber trotzdem schon gezahlt hast?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7526879559460356096)|
+|12.11.2026|#Aufwachfrage: Was ist in deinem kleinen Universum heute spürbar besser als vor einem Jahr?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7526524917882822656)|
+|11.11.2026|#Aufwachfrage: Für welchen Typ Mensch wärst du ideal als Mentor:in?<br><br>Inspiriert durch dieses Buch, das ich vor etlichen Jahren von Timothée Bourguignon geschenkt bekommen habe.|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7526174290904530944)|
+|10.11.2026|#Aufwachfrage: Was ist deine Petrischale im Job?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7525789993538306048)|
+|09.11.2026|#Aufwachfrage: Was sagst du zu jemandem, der Angst hat?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7525466961942585347)|
+|06.11.2026|#Aufwachfrage: Welches Job-Placebo wirkt bei dir, obwohl eigentlich kein Wirkstoff drin ist?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7524375583896780801)|
+|05.11.2026|#Aufwachfrage: Welcher Titel aus der Buchreihe „... für Dummies“ sollte dringend noch geschrieben (und auch gelesen) werden?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7524021843368804354)|
+|04.11.2026|#Aufwachfrage: Was sind üblicherweise die ersten fünf Tasks nach dem Start deiner Arbeitszeit?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7523653352803422208)|
+|03.11.2026|#Aufwachfrage: Wofür benutzt du deine Macht?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7523277965317570562)|
+|02.11.2026|#Aufwachfrage: Wofür bist du Influencer:in?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7522908187503710208)|
+|30.10.2026|#Aufwachfrage: Was hast du zuletzt von (d)einem Kind gelernt?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7521818588878405632)|
+|29.10.2026|#Aufwachfrage: Wo in deinem beruflichen Umfeld klaffen gemessene und erlebte Daten am weitesten auseinander?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7521454297491021824)|
+|28.10.2026|#Aufwachfrage: Wie gut genug ist „gut genug“ für dich?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7521094659503296512)|
+|27.10.2026|#Aufwachfrage: Wie verhindert man, dass ein anfangs nützliches Qualitätsmanagementsystem über die Zeit in ein sich selbsterhaltendes Bremsmonster mutiert?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7520735549322612737)|
+|26.10.2026|#Aufwachfrage: Welche Sprichwörter nerven?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7520369857058500608)|
+|23.10.2026|#Aufwachfrage: Was ist "Ambition" für dich und wie ambitioniert schätzt du dich selbst ein?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7519259979414085632)|
+|22.10.2026|#Aufwachfrage: Welche Reflexionsfrage hast du für mich für meinen heutigen ganz privaten Personal-Retreat-Tag?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7518898161550028800)|
+|21.10.2026|#Aufwachfrage: Welche Sachbücher hast du bisher am häufigsten weiterempfohlen (und warum)?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7518564002726203392)|
+|20.10.2026|#Aufwachfrage: Was sind deine Hacks gegen Zynismus in Gesprächen?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7518197606921990144)|
+|17.10.2026|#Aufwachfrage: Wie charismatisch sollte deine Führungskraft sein?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7517137563413893121)|
+|16.10.2026|#Aufwachfrage: Welches Feature müsste man aus LinkedIn entfernen, damit die Plattform mindestens doppelt so nützlich für dich wäre?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7516730403349508096)|
+|15.10.2026|#Aufwachfrage: Wo warst du deiner Zeit voraus und wo bist du es noch immer?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7516360773116542976)|
+|14.10.2026|#Aufwachfrage: Lieber zuerst analysieren oder lieber gleich anfangen?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7516003350170161152)|
+|13.10.2026|#Aufwachfrage: Wie hast du deine Berufung gefunden?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7515659938463993856)|
+|12.10.2026|#Aufwachfrage: Hat Social Media der Welt unterm Strich bisher eher genutzt oder geschadet?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7515296196014284800)|
+|09.10.2026|#Aufwachfrage: Welchen Tipp für erfolgreiche Arbeit in Projekten würdest du deinem jüngeren Ich geben?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7514202731385884673)|
+|08.10.2026|#Aufwachfrage: Was willst du entlernen?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7513845105729134592)|
+|05.10.2026|#Aufwachfrage: Welche 5 (konkreten) Sachen möchtest du lernen?<br><br>Inspiriert durch das Buch "Bequeme neue Welt" von Dr. Sibylle Anderl|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7512787971494961152)|
 |02.10.2026|#Aufwachfrage: Was mutest du dir freiwillig zu? Inspiriert durch das Buch "Bequeme neue Welt" von Sibylle Anderl|[LinkedIn](https://lnkd.in/p/eREvt3cc)|
+|20.12.2024|#Aufwachfrage: Is it professional for a Manager to use the word "hope"?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7275763971209527297)|
+|19.12.2024|#Aufwachfrage: What work myth did you never challenge yet?<br><br>(Not work related, but yesterday I finally proofed that a Milky Way bar does swim im milk but a Bounty bar sinks. Feels good to know that now)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7275396298684432385)|
+|18.12.2024|#Aufwachfrage: How much stick do you use beside the carrots in your job?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7275032139987841024)|
+|16.12.2024|#Aufwachfrage: What ministry is missing?<br>(Inspired by the book "The Ministry for the Future" by Kim Stanley Robinson).|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7274332105377996800)|
+|13.12.2024|#Aufwachfrage: What rituals do you have around reading?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7273235492136009728)|
+|12.12.2024|#Aufwachfrage: How do you campaign at the workplace for your job projects?<br>(Inspired by the hot phase of the general election (Bundestagswahl) in Germany that is about to start)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7272874239551049729)|
+|09.12.2024|#Aufwachfrage: December in your job: How busy is this month, compared to the rest of your professional year?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7271801005967642624)|
+|06.12.2024|#Aufwachfrage: What technology unfortunately disappeared from your life?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7270709994277244929)|
+|05.12.2024|#Aufwachfrage: What are the outlets for your vanity?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7270320074794668032)|
 |04.12.2024|#Aufwachfrage: What is the difference between idealism and naivety?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7269971253115965440-r38r?utm_source=share&utm_medium=member_desktop)|
 |03.12.2024|#Aufwachfrage: Are you more certain or less certain that you are right, compared to your younger self?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7269588316071645184-TbE4?utm_source=share&utm_medium=member_desktop)|
 |28.11.2024|#Aufwachfrage: What role does fun play in your work day? (I don't mean the joy of work, but nonsense, jokes, silliness, laughter and wacky actions.)|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7267800792210759680-Ewtu?utm_source=share&utm_medium=member_desktop)|
@@ -89,6 +133,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |08.11.2024|#Aufwachfrage: How often do you usually hang out with colleagues in your private life?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7260570582671405056-Dg03?utm_source=share&utm_medium=member_desktop)|
 |07.11.2024|#Aufwachfrage: What do you draw hope from in dark times?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-aufwachfrage-activity-7260192014049099777-qXTi?utm_source=share&utm_medium=member_desktop)|
 |06.11.2024|#Aufwachfrage: Is there such a thing as “positive sarcasm”?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7259830581771874305-X4Yw?utm_source=share&utm_medium=member_desktop)|
+|04.11.2024|#Aufwachfrage: Have you ever actively contributed to revolutions (maybe even in the workplace)?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7259106983474032641)|
 |31.10.2024|#Aufwachfrage: How do you find your direction?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7257667915703894017-8rYQ?utm_source=share&utm_medium=member_desktop)|
 |29.10.2024|#Aufwachfrage: Can ethical behavior and capitalism actually coexist?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7256931123467841536-u6D5?utm_source=share&utm_medium=member_desktop)|
 |28.10.2024|#Aufwachfrage: What AI policy do you wish for from your CEO?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7256568174291177472-Dpdp?utm_source=share&utm_medium=member_desktop)|
@@ -117,6 +162,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |18.09.2024|#Aufwachfrage: How good are you at accepting your strengths?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7242046749094096896-zHda?utm_source=share&utm_medium=member_desktop)|
 |17.09.2024|#Aufwachfrage: What didn't change since your childhood?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7241691237504679937-nEEz?utm_source=share&utm_medium=member_desktop)|
 |16.09.2024|#Aufwachfrage: What of your very own #legacy from your professional life can you already grasp?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-legacy-activity-7241305080535072768-HQEz?utm_source=share&utm_medium=member_desktop)|
+|13.09.2024|#Aufwachfrage: What makes you realize that you don't fully listen to your counterpart?<br><br>---<br>Inspired by a recent conversation with Tobias Rauh and Nele Enkelmann about the books "Supercommunicators" and "You're Not Listening".<br><br>Nudged by the posting of Gitte Klitgaard about communication a few hours ago: (LinkedIn deleted the link)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7240239423668330496)|
 |12.09.2024|#Aufwachfrage: How many people really really get you?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7239894407833874432-SeWE?utm_source=share&utm_medium=member_desktop)|
 |10.03.2022|#Aufwachfrage: Bei aller Offenheit für #Veränderung, was soll sich bitte NICHT ändern?|[Twitter](http://twitter.com/udowiegaertner/statuses/1501815194149871617)|
 |08.03.2022|#Aufwachfrage: An wie vielen von zehn durchschnittlichen Tagen hast du ein schlechtes Gewissen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1501090420910137344)|
