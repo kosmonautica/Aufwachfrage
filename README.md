@@ -35,7 +35,6 @@ Feedback und Ideen sehr gerne an Udo via [LinkedIn](https://www.linkedin.com/in/
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
-|07.12.2026|#Aufwachfrage: Test 2|[LinkedIn](https://lnkd.in/p/eJCaPjCD)|
 |07.12.2026|#Aufwachfrage: Wie hat sich dein Anspruch an dich selbst über die letzten Jahre verändert?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7535587056631103489)|
 |04.12.2026|#Aufwachfrage: Was siehst du heute, was du am Anfang deiner Karriere noch nicht gesehen hast?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7534500306861076480)|
 |03.12.2026|#Aufwachfrage: Zu welchen Themen oder Gelegenheiten hast du FOMO?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7534134726614515712)|
