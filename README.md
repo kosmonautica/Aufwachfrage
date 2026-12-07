@@ -69,6 +69,15 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
+|07.12.2026|#Aufwachfrage: Wie hat sich dein Anspruch an dich selbst über die letzten Jahre verändert?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7535587056631103489)|
+|04.12.2026|#Aufwachfrage: Was siehst du heute, was du am Anfang deiner Karriere noch nicht gesehen hast?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7534500306861076480)|
+|03.12.2026|#Aufwachfrage: Zu welchen Themen oder Gelegenheiten hast du FOMO?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7534134726614515712)|
+|02.12.2026|#Aufwachfrage: Wie oft klickst du auf Adventskalender-Postings auf LinkedIn?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533761960593502208)|
+|01.12.2026|#Aufwachfrage: Sagst du üblicherweise, was du willst?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533407774198677504)|
+|30.11.2026|#Aufwachfrage: Wir nutzen im Job viele Begriffe aus Krieg und Gewalt. Welche weniger martialischen Alternativen fallen euch für diese Beispiele ein?<br /><br />War Room<br />Kampagne<br />Strategie<br />Taktik<br />Hauptquartier<br />Task Force<br />Kill Your Darling<br />Kill Switch<br />Preiskrieg<br />Kampfpreis<br />Guerilla Marketing<br />Stabsstelle<br />Kollateralschaden<br />Deadline<br />Killer Feature<br />Headhunting<br />Pain Point<br />Bleeding Edge<br />Command & Control<br />Silver Bullet|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7533093101016563712)|
+|27.11.2026|#Aufwachfrage: Was geschah am besten Arbeitstag deines bisherigen Berufslebens?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531992102549798912)|
+|26.11.2026|#Aufwachfrage: Wie kommst du auf Veranstaltungen in echte Verbindung mit Menschen, wenn du niemanden kennst?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531599292130840576)|
+|25.11.2026|#Aufwachfrage: Was machst du im Job absichtlich (noch) nicht mit KI, obwohl ein LLM es vermutlich effizienter lösen könnte und der Datenschutz kein Problem wäre?<br /><br />PS: "Denken" als Antwort gilt nicht, da zu offensichtlich ;-)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:activity:7531241740754681856)|
 |24.11.2026|#Aufwachfrage: Wie oft bzw. wie intensiv stöberst du in deinen alten Fotos?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7530879668695195648)|
 |23.11.2026|#Aufwachfrage: Was macht Appelle wirkungslos?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7530517592021569537)|
 |20.11.2026|#Aufwachfrage: Wie findest du raus, ob dir vergeben wurde?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7529422385985380352)|
