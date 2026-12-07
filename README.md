@@ -4,7 +4,7 @@
 Das sind Fragen, die früh am Morgen zum Nachdenken und zum Reflektieren einladen.
 
 ### Hintergrund
-Seit Dezember 2015 stellt Udo Wiegärtner fast jeden Werktagmorgen (von ein paar Pausen abgesehen) eine Frage unter dem HasHtag #Aufwachfrage.
+Seit Dezember 2015 stellt Udo Wiegärtner fast jeden Werktagmorgen (von ein paar Pausen abgesehen) eine Frage unter dem Hashtag #Aufwachfrage.
  Das geschah zuerst auf Twitter, später dann auf LinkedIn.
 
 Aus den Fragen entstand und entsteht oft ein interessanter, vielschichtiger und fast immer sehr wertschätzender Austausch von Sichtweisen und Ideen unter den Usern von Twitter und LinkedIn.  
