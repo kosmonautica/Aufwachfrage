@@ -73,12 +73,12 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |23.11.2026|#Aufwachfrage: Was macht Appelle wirkungslos?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7530517592021569537)|
 |20.11.2026|#Aufwachfrage: Wie findest du raus, ob dir vergeben wurde?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7529422385985380352)|
 |19.11.2026|#Aufwachfrage: Auf welchem Auge bist du im Job bzw. privat manchmal blind?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7529070701308231680)|
-|18.11.2026|#Aufwachfrage: Warum sind wir als Gesellschaft so fasziniert von Gewalt, Drogen und Kriminalität, dass die Unterhaltungsbranche damit so viel Geld verdienen kann?<br><br>PS: Die Sicht von GTA-Fans auf die Frage interessiert mich besonders.|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7528706639240257536)|
+|18.11.2026|#Aufwachfrage: Warum sind wir als Gesellschaft so fasziniert von Gewalt, Drogen und Kriminalität, dass die Unterhaltungsbranche damit so viel Geld verdienen kann?<br /><br />PS: Die Sicht von GTA-Fans auf die Frage interessiert mich besonders.|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7528706639240257536)|
 |17.11.2026|#Aufwachfrage: Was prokrastinierst du?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7528336979671949313)|
 |16.11.2026|#Aufwachfrage: Was sollte ich den Teilnehmenden meines Scrum-Refresher-Trainings diese Woche unbedingt sagen?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7527985013745831937)|
 |13.11.2026|#Aufwachfrage: Was sind Alltagsbeispiele absurder Preise, die du aber trotzdem schon gezahlt hast?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7526879559460356096)|
 |12.11.2026|#Aufwachfrage: Was ist in deinem kleinen Universum heute spürbar besser als vor einem Jahr?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7526524917882822656)|
-|11.11.2026|#Aufwachfrage: Für welchen Typ Mensch wärst du ideal als Mentor:in?<br><br>Inspiriert durch dieses Buch, das ich vor etlichen Jahren von Timothée Bourguignon geschenkt bekommen habe.|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7526174290904530944)|
+|11.11.2026|#Aufwachfrage: Für welchen Typ Mensch wärst du ideal als Mentor:in?<br /><br />Inspiriert durch dieses Buch, das ich vor etlichen Jahren von Timothée Bourguignon geschenkt bekommen habe.|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7526174290904530944)|
 |10.11.2026|#Aufwachfrage: Was ist deine Petrischale im Job?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7525789993538306048)|
 |09.11.2026|#Aufwachfrage: Was sagst du zu jemandem, der Angst hat?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7525466961942585347)|
 |06.11.2026|#Aufwachfrage: Welches Job-Placebo wirkt bei dir, obwohl eigentlich kein Wirkstoff drin ist?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7524375583896780801)|
@@ -103,14 +103,14 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |12.10.2026|#Aufwachfrage: Hat Social Media der Welt unterm Strich bisher eher genutzt oder geschadet?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7515296196014284800)|
 |09.10.2026|#Aufwachfrage: Welchen Tipp für erfolgreiche Arbeit in Projekten würdest du deinem jüngeren Ich geben?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7514202731385884673)|
 |08.10.2026|#Aufwachfrage: Was willst du entlernen?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7513845105729134592)|
-|05.10.2026|#Aufwachfrage: Welche 5 (konkreten) Sachen möchtest du lernen?<br><br>Inspiriert durch das Buch "Bequeme neue Welt" von Dr. Sibylle Anderl|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7512787971494961152)|
+|05.10.2026|#Aufwachfrage: Welche 5 (konkreten) Sachen möchtest du lernen?<br /><br />Inspiriert durch das Buch "Bequeme neue Welt" von Dr. Sibylle Anderl|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7512787971494961152)|
 |02.10.2026|#Aufwachfrage: Was mutest du dir freiwillig zu? Inspiriert durch das Buch "Bequeme neue Welt" von Sibylle Anderl|[LinkedIn](https://lnkd.in/p/eREvt3cc)|
 |20.12.2024|#Aufwachfrage: Is it professional for a Manager to use the word "hope"?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7275763971209527297)|
-|19.12.2024|#Aufwachfrage: What work myth did you never challenge yet?<br><br>(Not work related, but yesterday I finally proofed that a Milky Way bar does swim im milk but a Bounty bar sinks. Feels good to know that now)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7275396298684432385)|
+|19.12.2024|#Aufwachfrage: What work myth did you never challenge yet?<br /><br />(Not work related, but yesterday I finally proofed that a Milky Way bar does swim im milk but a Bounty bar sinks. Feels good to know that now)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7275396298684432385)|
 |18.12.2024|#Aufwachfrage: How much stick do you use beside the carrots in your job?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7275032139987841024)|
-|16.12.2024|#Aufwachfrage: What ministry is missing?<br>(Inspired by the book "The Ministry for the Future" by Kim Stanley Robinson).|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7274332105377996800)|
+|16.12.2024|#Aufwachfrage: What ministry is missing?<br />(Inspired by the book "The Ministry for the Future" by Kim Stanley Robinson).|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7274332105377996800)|
 |13.12.2024|#Aufwachfrage: What rituals do you have around reading?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:ugcPost:7273235492136009728)|
-|12.12.2024|#Aufwachfrage: How do you campaign at the workplace for your job projects?<br>(Inspired by the hot phase of the general election (Bundestagswahl) in Germany that is about to start)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7272874239551049729)|
+|12.12.2024|#Aufwachfrage: How do you campaign at the workplace for your job projects?<br />(Inspired by the hot phase of the general election (Bundestagswahl) in Germany that is about to start)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7272874239551049729)|
 |09.12.2024|#Aufwachfrage: December in your job: How busy is this month, compared to the rest of your professional year?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7271801005967642624)|
 |06.12.2024|#Aufwachfrage: What technology unfortunately disappeared from your life?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7270709994277244929)|
 |05.12.2024|#Aufwachfrage: What are the outlets for your vanity?|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7270320074794668032)|
@@ -144,7 +144,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |21.10.2024|#Aufwachfrage: How many of your 10 most promising unfinished ideas have you told your colleagues or boss about?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7254006773320237057-Br7Q?utm_source=share&utm_medium=member_desktop)|
 |11.10.2024|#Aufwachfrage: Which sentences give you wings?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7250364773119225857-PMBo?utm_source=share&utm_medium=member_desktop)|
 |10.10.2024|#Aufwachfrage: Which sentences are you allergic to?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7250029767087853568-AGWL?utm_source=share&utm_medium=member_desktop)|
-|09.10.2024|#Aufwachfrage: How important is it for hashtag#ProductOwners to act as internal salespeople for the product vision versus collaborating with the dev team?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-productowners-activity-7249663506537492481-7D1d?utm_source=share&utm_medium=member_desktop)|
+|09.10.2024|#Aufwachfrage: How important is it for #ProductOwners to act as internal salespeople for the product vision versus collaborating with the dev team?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-productowners-activity-7249663506537492481-7D1d?utm_source=share&utm_medium=member_desktop)|
 |08.10.2024|#Aufwachfrage: When is your mood baseline set for the day?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7249312335511584768-gUhr?utm_source=share&utm_medium=member_desktop)|
 |07.10.2024|#Aufwachfrage: What will likely be your ratio between creating things and managing things this upcoming week?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7248934199707975680-0imd?utm_source=share&utm_medium=member_desktop)|
 |04.10.2024|#Aufwachfrage: What role should #euphoria play in our jobs?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-euphoria-activity-7247859118810574850-ByXZ?utm_source=share&utm_medium=member_desktop)|
@@ -162,7 +162,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |18.09.2024|#Aufwachfrage: How good are you at accepting your strengths?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7242046749094096896-zHda?utm_source=share&utm_medium=member_desktop)|
 |17.09.2024|#Aufwachfrage: What didn't change since your childhood?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7241691237504679937-nEEz?utm_source=share&utm_medium=member_desktop)|
 |16.09.2024|#Aufwachfrage: What of your very own #legacy from your professional life can you already grasp?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-legacy-activity-7241305080535072768-HQEz?utm_source=share&utm_medium=member_desktop)|
-|13.09.2024|#Aufwachfrage: What makes you realize that you don't fully listen to your counterpart?<br><br>---<br>Inspired by a recent conversation with Tobias Rauh and Nele Enkelmann about the books "Supercommunicators" and "You're Not Listening".<br><br>Nudged by the posting of Gitte Klitgaard about communication a few hours ago: (LinkedIn deleted the link)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7240239423668330496)|
+|13.09.2024|#Aufwachfrage: What makes you realize that you don't fully listen to your counterpart?<br /><br />---<br />Inspired by a recent conversation with Tobias Rauh and Nele Enkelmann about the books "Supercommunicators" and "You're Not Listening".<br /><br />Nudged by the posting of Gitte Klitgaard about communication a few hours ago: (LinkedIn deleted the link)|[LinkedIn](https://www.linkedin.com/feed/update/urn:li:share:7240239423668330496)|
 |12.09.2024|#Aufwachfrage: How many people really really get you?|[LinkedIn](https://www.linkedin.com/posts/udowiegaertner_aufwachfrage-activity-7239894407833874432-SeWE?utm_source=share&utm_medium=member_desktop)|
 |10.03.2022|#Aufwachfrage: Bei aller Offenheit für #Veränderung, was soll sich bitte NICHT ändern?|[Twitter](http://twitter.com/udowiegaertner/statuses/1501815194149871617)|
 |08.03.2022|#Aufwachfrage: An wie vielen von zehn durchschnittlichen Tagen hast du ein schlechtes Gewissen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1501090420910137344)|
@@ -194,7 +194,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 31.01.2022|Wie wichtig findest du deine Profilbilder bei Kommunikations-Tools und sozialen Netzwerken?|[Twitter](https://twitter.com/udowiegaertner/status/1488036491339128832)|
 |01.02.2022|#Aufwachfrage: Wie viele Leute wissen, wie es dir wirklich geht?|[Twitter](http://twitter.com/udowiegaertner/statuses/1488406786017316864)|
 |31.01.2022|#Aufwachfrage: Wie wichtig findest du deine Profilbilder bei Kommunikations-Tools und sozialen Netzwerken?|[Twitter](http://twitter.com/udowiegaertner/statuses/1488036491339128832)|
-|28.01.2022|#Aufwachfrage: Woran merkst du, dass du vermutlich gerade  Spuren hinterlässt, die anderen helfen?<br />(inspiriert durch die Frage von @klarheitwirkt)|[Twitter](http://twitter.com/udowiegaertner/statuses/1486959592227717122)|
+|28.01.2022|#Aufwachfrage: Woran merkst du, dass du vermutlich gerade Spuren hinterlässt, die anderen helfen?<br />(inspiriert durch die Frage von @klarheitwirkt)|[Twitter](http://twitter.com/udowiegaertner/statuses/1486959592227717122)|
 |27.01.2022|#Aufwachfrage: Glaubst du dir?|[Twitter](http://twitter.com/udowiegaertner/statuses/1486595017405775873)|
 |26.01.2022|#Aufwachfrage: Was ist dein Rezept, um nicht vorschnell (oder gar ungefragt) Ratschläge zu geben?|[Twitter](http://twitter.com/udowiegaertner/statuses/1486232541568937985)|
 |25.01.2022|#Aufwachfrage: Willst du wissen, was deine Kolleg*innen verdienen?<br />(aufbauend auf der gestrigen Aufwachfrage: [https://t.co/iauzLsCP19](https://t.co/iauzLsCP19))|[Twitter](http://twitter.com/udowiegaertner/statuses/1485867391754113030)|
@@ -203,7 +203,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |20.01.2022|#Aufwachfrage: Welches #Geräusch verbindest du mit deinen eigenen Erfolgen<br />#erfolg|[Twitter](http://twitter.com/udowiegaertner/statuses/1484048286793322496)|
 |19.01.2022|#Aufwachfrage: Wenn am Ende jedes deiner #BusinessMeetings ein #FactChecker die gesprochenen Inhalte prüfen würde, welche Art Themen würden wohl an #unwahr gefunden werden?<br />(Inspiriert durch den #Faktencheck in jeder Folge des #Podcast @wochendaemmrung / [https://buff.ly/3nDvSMA](https://buff.ly/3nDvSMA))|[Twitter](http://twitter.com/udowiegaertner/statuses/1483695335390294025)|
 |18.01.2022|#Aufwachfrage: Was war das Wertvollste, das du dir in letzter Zeit von anderen abgeschaut hast?<br />#stealWithPride|[Twitter](http://twitter.com/udowiegaertner/statuses/1483333397426618369)|
-|15.01.2022|#Aufwachfrage: Wie würdest du einem Kind  (2. Klasse) den Satz "die #Würde des Menschen ist unantastbar" erklären?<br />#Grundgesetz|[Twitter](http://twitter.com/udowiegaertner/statuses/1482260025494188032)|
+|15.01.2022|#Aufwachfrage: Wie würdest du einem Kind (2. Klasse) den Satz "die #Würde des Menschen ist unantastbar" erklären?<br />#Grundgesetz|[Twitter](http://twitter.com/udowiegaertner/statuses/1482260025494188032)|
 |14.01.2022|#Aufwachfrage: Welche Szene wäre vermutlich die erhellenste, wenn jemand ein "Behind the Scenes" Video von dir in deinem Job machen würde?|[Twitter](http://twitter.com/udowiegaertner/statuses/1481860905008828416)|
 |13.01.2022|#Aufwachfrage: Was ist bei euch im Unternehmen grad so der "heiße Sch**ß", den eine Firma unbedingt machen sollte?|[Twitter](http://twitter.com/udowiegaertner/statuses/1481521422958796804)|
 |12.01.2022|#Aufwachfrage: Bis zum wievielten Januar wünscht man Mitmenschen eigentlich noch ein gutes neues Jahr, ohne dass es seltsam wirkt?<br />#askingForFriend|[Twitter](http://twitter.com/udowiegaertner/statuses/1481159086267936768)|
@@ -248,13 +248,13 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |10.11.2021|#Aufwachfrage: Wie entwickelt man eine #Firmenstrategie, wenn man schon eine #Vision/ #Mission hat?|[Twitter](http://twitter.com/udowiegaertner/statuses/1458319257146626053)|
 |09.11.2021|#Aufwachfrage: Du darfst 3 Straßennamen für wichtige Straßen deiner Stadt neu vergeben. Welche Namen wählst du?<br />(PS: Die Bürger wissen, dass DU die Namen vergeben hast)|[Twitter](http://twitter.com/udowiegaertner/statuses/1457957044661673985)|
 |08.11.2021|#Aufwachfrage: Welcher Spruch sollte endlich mal auf T-Shirts gedruckt werden?<br />---<br />(inspiriert durch @MirUnauffaellig, der mir [http://Zufallsshirt.de](http://Zufallsshirt.de) gezeigt hat)|[Twitter](http://twitter.com/udowiegaertner/statuses/1457603839268360194)|
-|05.11.2021|#Aufwachfrage: Was ist nur für Dich "Psycho-Logisch?“<br />oder<br />Welche Wahrheit gilt für nur für Dich und niemand sonst?<br />(danke für die Frage an @ArminSchubert)|[Twitter](http://twitter.com/udowiegaertner/statuses/1456516736753209373)|
+|05.11.2021|#Aufwachfrage: Was ist nur für Dich "Psycho-Logisch"?<br />oder<br />Welche Wahrheit gilt für nur für Dich und niemand sonst?<br />(danke für die Frage an @ArminSchubert)|[Twitter](http://twitter.com/udowiegaertner/statuses/1456516736753209373)|
 |04.11.2021|#Aufwachfrage: Wie ausgeprägt liest du die Aufdrucke auf Kleidungsstücken deiner Mitmenschen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1456154327878410244)|
 |03.11.2021|#Aufwachfrage: Welche #SocialMedia Plattformen hast du im Laufe der Zeit wieder aufgegeben?|[Twitter](http://twitter.com/udowiegaertner/statuses/1455792970825969667)|
 |02.11.2021|#Aufwachfrage: Welche Vorteile haben #Schuldgefühle?|[Twitter](http://twitter.com/udowiegaertner/statuses/1455425459106324482)|
-|01.11.2021|##Aufwachfrage: Welche Gespräche machen dich (gefühlt) dümmer?<br />---<br />(inspiriert durch ein Gespräch mit @erbsedigital, das mich klüger gemacht hat).|[Twitter](http://twitter.com/udowiegaertner/statuses/1455067213858316290)|
+|01.11.2021|#Aufwachfrage: Welche Gespräche machen dich (gefühlt) dümmer?<br />---<br />(inspiriert durch ein Gespräch mit @erbsedigital, das mich klüger gemacht hat).|[Twitter](http://twitter.com/udowiegaertner/statuses/1455067213858316290)|
 |29.10.2021|#Aufwachfrage: Welche #Fehler hast du diese Woche gemacht?<br />---<br />(inspiriert durch ein gutes Gespräch mit @rgies und @UliPfeiffer während der @ManageAgile)<br />#ma2021aha|[Twitter](http://twitter.com/udowiegaertner/statuses/1453968337268994056)|
-|28.10.2021|#Aufwachfrage: Woran erkennst du den #StatusQuo ?|[Twitter](http://twitter.com/udowiegaertner/statuses/1453613358847078404)|
+|28.10.2021|#Aufwachfrage: Woran erkennst du den #StatusQuo?|[Twitter](http://twitter.com/udowiegaertner/statuses/1453613358847078404)|
 |26.10.2021|#Aufwachfrage: Wie oft wünschst du dir etwas?|[Twitter](http://twitter.com/udowiegaertner/statuses/1452877683545755656)|
 |25.10.2021|#Aufwachfrage: Weisst du üblicherweise schon vorher, dass du demnächst mutig sein wirst?<br />#Mut|[Twitter](http://twitter.com/udowiegaertner/statuses/1452515311815643137)|
 |22.10.2021|#Aufwachfrage: Was könnten Mehrwerte von hybriden #Konferenzen sein, die weder reine Online- noch reine Präsenz-Konferenzen abdecken können?<br />---<br />(inspiriert durch die @ManageAgile nächste Woche, mein erster Konferenzbesuch seit 2 Jahren u. meine 1. Hybridkonf.)<br />#ma2021aha|[Twitter](http://twitter.com/udowiegaertner/statuses/1451427376332689414)|
@@ -271,7 +271,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |07.10.2021|#Aufwachfrage: Was ist dein Tipp, um öfter "Nein" zu sagen, wenn eine Bitte/eine Aufgabe an dich herangetragen wird?|[Twitter](http://twitter.com/udowiegaertner/statuses/1445988262938566659)|
 |06.10.2021|#Aufwachfrage: Muss eine disziplinarische Führungskraft charismatisch sein?|[Twitter](http://twitter.com/udowiegaertner/statuses/1445629898945548295)|
 |05.10.2021|#Aufwachfrage: Woher weißt du, ob du bei der Lösung eines komplexen Problems eher ganz nah ran oder mit Abstand drauf schauen solltest?<br />("Natürlich beides" steht als Antwort nicht zur Verfügung, damit wir ins Nachdenken kommen ;-)|[Twitter](http://twitter.com/udowiegaertner/statuses/1445276113442385921)|
-|04.10.2021|#Aufwachfrage: Was ist das tl;dr deiner Arbeit (gerne ohne Sarkasmus/Zynismus)?<br />Danke für die Inspiration zu dieser Frage an @ba2019.)|[Twitter](http://twitter.com/udowiegaertner/statuses/1444905120643403778)|
+|04.10.2021|#Aufwachfrage: Was ist das tl;dr deiner Arbeit (gerne ohne Sarkasmus/Zynismus)?<br />(Danke für die Inspiration zu dieser Frage an @ba2019.)|[Twitter](http://twitter.com/udowiegaertner/statuses/1444905120643403778)|
 |01.10.2021|#Aufwachfrage: Kannst du auch anders?|[Twitter](http://twitter.com/udowiegaertner/statuses/1443806675522228224)|
 |30.09.2021|#Aufwachfrage: Gehörst du zum #Establishment?|[Twitter](http://twitter.com/udowiegaertner/statuses/1443450143496359938)|
 |29.09.2021|#Aufwachfrage: Welche Orte machen dich ruhig?<br />(gerne mit Foto)|[Twitter](http://twitter.com/udowiegaertner/statuses/1443092828238798852)|
@@ -280,14 +280,14 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |24.09.2021|#Aufwachfrage: Wie hat sich dein Können im #Zuhören über die letzten Jahre entwickelt?|[Twitter](http://twitter.com/udowiegaertner/statuses/1441281279614492673)|
 |23.09.2021|#Aufwachfrage: Welche Punkte stehen noch auf deiner beruflichen #BucketList?<br />--<br />(Ohne Anglizismen gefragt: Was willst du im Job unbedingt noch machen, bevor du in Rente gehst?)|[Twitter](http://twitter.com/udowiegaertner/statuses/1440916943503073280)|
 |22.09.2021|#Aufwachfrage: Welches tote Pferd reitest du immer noch?|[Twitter](http://twitter.com/udowiegaertner/statuses/1440584555811856387)|
-|20.09.2021|#Aufwachfrage: Bist du im Job, gemäß dem #PeterPrinzip, bereits an der Position deiner maximalen Unfähigkeit angekommen?<br >---<br /> „In einer Hierarchie neigt jeder Beschäftigte dazu, bis zu seiner Stufe der Unfähigkeit aufzusteigen.“ (Laurence J. Peter)|[Twitter](http://twitter.com/udowiegaertner/statuses/1439830881221423108)|
+|20.09.2021|#Aufwachfrage: Bist du im Job, gemäß dem #PeterPrinzip, bereits an der Position deiner maximalen Unfähigkeit angekommen?<br />---<br /> „In einer Hierarchie neigt jeder Beschäftigte dazu, bis zu seiner Stufe der Unfähigkeit aufzusteigen.“ (Laurence J. Peter)|[Twitter](http://twitter.com/udowiegaertner/statuses/1439830881221423108)|
 |17.09.2021|#Aufwachfrage: Was unterscheidet bei dir einen Job, den du gerne machst von einem, den du nicht gerne machst?|[Twitter](http://twitter.com/udowiegaertner/statuses/1438745231466373123)|
 |16.09.2021|#Aufwachfrage: Was fördert dein #Vertrauen in fremde Menschen, denen du begegnest?|[Twitter](http://twitter.com/udowiegaertner/statuses/1438382190308564994)|
 |15.09.2021|#Aufwachfrage: Wie stark traust du der #Wettervorhersage?|[Twitter](http://twitter.com/udowiegaertner/statuses/1438019825843019776)|
 |14.09.2021|#Aufwachfrage: Was verbindest du mit dem Begriff #oldSchool im beruflichen Kontext?|[Twitter](http://twitter.com/udowiegaertner/statuses/1437657883458609152)|
 |13.09.2021|#Aufwachfrage: Wer bist du nicht mehr?|[Twitter](http://twitter.com/udowiegaertner/statuses/1437293121365229569)|
 |10.09.2021|#Aufwachfrage: Was sind deine Tipps oder Aha-Momente zu asynchroner Zusammenarbeit?<br />#asyncWork #asynchroneZusammenarbeit|[Twitter](http://twitter.com/udowiegaertner/statuses/1436207955410620416)|
-|09.09.2021|#Aufwachfrage: Welcher Aspekt deiner Arbeit  entspricht am ehesten dem, was gemeinhin mit "Made in Germany" umschrieben wird?<br />#MadeInGermany|[Twitter](http://twitter.com/udowiegaertner/statuses/1435845460091080708)|
+|09.09.2021|#Aufwachfrage: Welcher Aspekt deiner Arbeit entspricht am ehesten dem, was gemeinhin mit "Made in Germany" umschrieben wird?<br />#MadeInGermany|[Twitter](http://twitter.com/udowiegaertner/statuses/1435845460091080708)|
 |08.09.2021|#Aufwachfrage: Wie passt innovativ sein und konservativ sein zusammen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1435497344364077056)|
 |07.09.2021|#Aufwachfrage: Was lädt deinen internen Akku nachhaltig auf?|[Twitter](http://twitter.com/udowiegaertner/statuses/1435128343758786560)|
 |10.08.2021|#Aufwachfrage: Werdet ihr Anfang September wieder bei der Aufwachfrage dabei sein, da ich ab morgen für 3 Wochen #Urlaub, Fragenpause und Social Media Vermeidung mache?<br />PS: Ich freue mich, wenn ihr in der Zeit die Aufwachfrage selber in die Hand nehmt.|[Twitter](http://twitter.com/udowiegaertner/statuses/1425001794594299905)|
@@ -297,7 +297,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |04.08.2021|#Aufwachfrage: Arbeitest du mehr oder weniger als vor der #Pandemie?|[Twitter](http://twitter.com/udowiegaertner/statuses/1422799524884586496)|
 |03.08.2021|#Aufwachfrage: Wie würdest du dich beschreiben, wenn du das genaue Gegenteil von dir wärst?|[Twitter](http://twitter.com/udowiegaertner/statuses/1422437213309112320)|
 |02.08.2021|#Aufwachfrage: Was geschah im besten Meeting deines Lebens (das wirklich stattgefunden hat)?|[Twitter](http://twitter.com/udowiegaertner/statuses/1422074817990234114)|
-|30.07.2021|#Aufwachfrage:  Wenn Dir jemand eine Aufwachfrage stellen würde, die Dich voller Energie in den Tag starten lässt, welche wäre das?<br />(Danke für die Frage an @mgaertne)|[Twitter](http://twitter.com/udowiegaertner/statuses/1420971963389038594)|
+|30.07.2021|#Aufwachfrage: Wenn Dir jemand eine Aufwachfrage stellen würde, die Dich voller Energie in den Tag starten lässt, welche wäre das?<br />(Danke für die Frage an @mgaertne)|[Twitter](http://twitter.com/udowiegaertner/statuses/1420971963389038594)|
 |29.07.2021|#Aufwachfrage: Erwartest du, dass dir Bekannte/Kolleg*innen/Freund*innen vor oder am Anfang eines Treffens sagen, wenn sie #ungeimpft sind?|[Twitter](http://twitter.com/udowiegaertner/statuses/1420625267471618048)|
 |29.07.2021|#Aufwachfrage: Was wirkt besonders charismatisch auf dich?<br />#charisma|[Twitter](http://twitter.com/udowiegaertner/statuses/1420606831899066371)|
 |28.07.2021|#Aufwachfrage: Welche Themen eignen sich besonders gut für asynchrone #Zusammenarbeit und welche so gar nicht?<br />#asynchron #RemoteWork|[Twitter](http://twitter.com/udowiegaertner/statuses/1420262874145038338)|
@@ -331,7 +331,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |21.06.2021|#Aufwachfrage: Was #skaliert zum Glück nicht?|[Twitter](http://twitter.com/udowiegaertner/statuses/1406854396554711041)|
 |18.06.2021|#Aufwachfrage: Hast du diese Woche etwas von Relevanz dazugelernt?|[Twitter](http://twitter.com/udowiegaertner/statuses/1405786516421496832)|
 |17.06.2021|#Aufwachfrage: Was war dein #MatsHummelsMoment in der letzten Zeit?<br />#MatsHummels #IamMats|[Twitter](http://twitter.com/udowiegaertner/statuses/1405403621706108933)|
-|16.06.2021|#Aufwachfrage: Wie schafft es deine Firma, ein erfolgloses Projekt zu stoppen, bevor es zu einem  untoten  #Zombieprojekt mutiert?|[Twitter](http://twitter.com/udowiegaertner/statuses/1405040953182785541)|
+|16.06.2021|#Aufwachfrage: Wie schafft es deine Firma, ein erfolgloses Projekt zu stoppen, bevor es zu einem untoten #Zombieprojekt mutiert?|[Twitter](http://twitter.com/udowiegaertner/statuses/1405040953182785541)|
 |15.06.2021|#Aufwachfrage: Nutzt sich #Dankbarkeit ab?|[Twitter](http://twitter.com/udowiegaertner/statuses/1404664452784533510)|
 |14.06.2021|#Aufwachfrage: Wie gelingt #HybridWork?<br />(gemeint ist das Zwischending zwischen #HomeOffice und Arbeit in der Firna).|[Twitter](http://twitter.com/udowiegaertner/statuses/1404317801402318850)|
 |11.06.2021|#Aufwachfrage: Woran erkennst du die #Reife des Teams, in dem du selber arbeitest?|[Twitter](http://twitter.com/udowiegaertner/statuses/1403230600929189888)|
@@ -359,7 +359,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |12.05.2021|#Aufwachfrage: Was macht ihr, wenn ihr einen #Tippfehler auf einer Seite eures Intranet entdeckt, die jemand anderes erstellt hat?|[Twitter](http://twitter.com/udowiegaertner/statuses/1392350151528824836)|
 |11.05.2021|#Aufwachfrage: Welche #Bewegung (im Sinne von Initiative) würdest du gerne starten?<br />[https://t.co/rpCMMl45tT](https://t.co/rpCMMl45tT)<br />#howToStartAMovement #TED|[Twitter](http://twitter.com/udowiegaertner/statuses/1392020121787457539)|
 |10.05.2021|#Aufwachfrage: Wie klar trennst du zwischen Beruf und Privatleben?|[Twitter](http://twitter.com/udowiegaertner/statuses/1391623332815065088)|
-|07.05.2021|#Aufwachfrage: Begründest du deine Antwort auf die Frage "Wie geht es dir?" oder gibst du lediglich ein "Gut / Geht so / Muss ja / etc)?|[Twitter](http://twitter.com/udowiegaertner/statuses/1390551405103026180)|
+|07.05.2021|#Aufwachfrage: Begründest du deine Antwort auf die Frage "Wie geht es dir?" oder gibst du lediglich ein "Gut / Geht so / Muss ja / etc."?|[Twitter](http://twitter.com/udowiegaertner/statuses/1390551405103026180)|
 |06.05.2021|#Aufwachfrage: Woran würdest du erkennen, dass du als #AgileCoach keinen für dich ausreichend signifikanten positiven Impact (mehr) auf dein Umfeld hast?|[Twitter](http://twitter.com/udowiegaertner/statuses/1390167015751618561)|
 |05.05.2021|#Aufwachfrage: Ist in einem guten #ProductOwner ein vollständiger #ProductManager enthalten?|[Twitter](http://twitter.com/udowiegaertner/statuses/1389807910608375811)|
 |04.05.2021|#Aufwachfrage: Wie lange kannst du ohne Internet Wert in deinem Job beitragen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1389450319508164609)|
@@ -432,7 +432,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |11.01.2021|Ich hatte für die Frage das Hashtag #Aufwachfrage vergessen.|[Twitter](http://twitter.com/udowiegaertner/statuses/1348539084583694337)|
 |08.01.2021|#Aufwachfrage: Nimmst du dir während deines Arbeitstages Zeitabschnitte zum "nur Denken"?|[Twitter](http://twitter.com/udowiegaertner/statuses/1347445459929980928)|
 |07.01.2021|#Aufwachfrage: Sollten die USA das 25th Amendement auf #Trump für seine letzten Tage im Amt anwenden?|[Twitter](http://twitter.com/udowiegaertner/statuses/1347086716646121478)|
-|06.01.2021|#Aufwachfrage: Stell dir vor, dein  bester Freund*in will sich 5000 € von dir leihen, um mit 2 Kumpels in ein fernes Land zu reisen. Die drei wollen dort einem Neugeborenen huldigen, den sie für Gottes Sohn halten. Würdest du das Geld leihen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1346737670643478528)|
+|06.01.2021|#Aufwachfrage: Stell dir vor, dein bester Freund*in will sich 5000 € von dir leihen, um mit 2 Kumpels in ein fernes Land zu reisen. Die drei wollen dort einem Neugeborenen huldigen, den sie für Gottes Sohn halten. Würdest du das Geld leihen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1346737670643478528)|
 |05.01.2021|#Aufwachfrage: Bist du gerne Verkäufer*in?<br />(inspiriert durch das Buch "To Sell Is Human" von @DanielPink / [https://t.co/JktUcjKKEx](https://t.co/JktUcjKKEx))|[Twitter](http://twitter.com/udowiegaertner/statuses/1346358271280623617)|
 |04.01.2021|#Aufwachfrage: Wie erklärt man Kindern, warum Menschen #Corona leugnen und sich zu Demos ohne Abstand und Maske versammeln?|[Twitter](http://twitter.com/udowiegaertner/statuses/1346021395088683008)|
 |02.01.2021|#Aufwachfrage: Wie können gute #Vorsätze gelingen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1345280695351058432)|
@@ -482,9 +482,9 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |26.10.2020|#Aufwachfrage: Bist du manchmal ein #Blockwart?|[Twitter](http://twitter.com/udowiegaertner/statuses/1320628808760872960)|
 |24.10.2020|#Aufwachfrage: Wer (außer dir selber) hat diese Woche dazu beigetragen, dass es dir gut geht? https://t.co/fMfxsfOYMw|[Twitter](http://twitter.com/udowiegaertner/statuses/1319895873392967682)|
 |23.10.2020|#Aufwachfrage: Was ist deine Definition von "gesunder Menschenverstand"?<br />---<br />(inspiriert durch ein sehr faszinieren… https://t.co/WtQZfNsdeP|[Twitter](http://twitter.com/udowiegaertner/statuses/1319526520403222528)|
-|22.10.2020|#Aufwachfrage Muss dein/e Chef*in in irgendwas besser sein als du, damit du sie/ihm als Führungskraft akzeptierst?<br />#leadership|[Twitter](http://twitter.com/udowiegaertner/statuses/1319164155493027840)|
+|22.10.2020|#Aufwachfrage: Muss dein/e Chef*in in irgendwas besser sein als du, damit du sie/ihm als Führungskraft akzeptierst?<br />#leadership|[Twitter](http://twitter.com/udowiegaertner/statuses/1319164155493027840)|
 |21.10.2020|#Aufwachfrage: Woran merkst du, dass du jemandem _wirklich_ vergeben hast?<br />#Vergebung|[Twitter](http://twitter.com/udowiegaertner/statuses/1318801694176759809)|
-|20.10.2020|#Aufwachfrage: Welche #Emotion zeigst du mutmaßlich am häufigsten  im Job?|[Twitter](http://twitter.com/udowiegaertner/statuses/1318439335759405057)|
+|20.10.2020|#Aufwachfrage: Welche #Emotion zeigst du mutmaßlich am häufigsten im Job?|[Twitter](http://twitter.com/udowiegaertner/statuses/1318439335759405057)|
 |19.10.2020|#Aufwachfrage: In welchen Bereichen würdest du von #ReverseMentoring durch jüngere Kolleg*innen am meisten profitieren?|[Twitter](http://twitter.com/udowiegaertner/statuses/1318076940235005952)|
 |16.10.2020|(Späte) #Aufwachfrage: Hast du schon mal ein zwischenmenschliches Problem via Email lösen können?|[Twitter](http://twitter.com/udowiegaertner/statuses/1317046875405635584)|
 |15.10.2020|#Aufwachfrage: Wie beeinflusst die Anwesenheit von Menschen des Upper Management die Dynamik eurer #Meetings?<br />(insp… https://t.co/id9jNIr8kq|[Twitter](http://twitter.com/udowiegaertner/statuses/1316625335149043712)|
@@ -559,8 +559,8 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |15.07.2020|#Aufwachfrage: Wie viele Re-Re-Fwd-Re-Re-Konversationen hast du je Woche in deinem Mailprogramm, obwohl ihr in der… https://t.co/mgsbV7GmGK|[Twitter](http://twitter.com/udowiegaertner/statuses/1283287686778966017)|
 |14.07.2020|#Aufwachfrage: Wie nennst du die Tätigkeit, wenn du Abends Filme oder Serien per Steeaming guckst?|[Twitter](http://twitter.com/udowiegaertner/statuses/1282925317192069120)|
 |13.07.2020|#Aufwachfrage: Woran erkennt man eine mentale Pandemie?|[Twitter](http://twitter.com/udowiegaertner/statuses/1282567600183169025)|
-|09.07.2020|#Aufwachfrage: Was ist dein Trick,  um #PowerPoint in Präsentationen besser zu nutzen?<br />(PowerPoint-Trolling darf fü… https://t.co/pafSKuybB6|[Twitter](http://twitter.com/udowiegaertner/statuses/1281110689428504579)|
-|08.07.2020|#Aufwachfrage / #GetAwakeQuestion:  How to gently kill good ideas so that great ideas might live?<br />(inspired by a co… https://t.co/Ac58crXrXK|[Twitter](http://twitter.com/udowiegaertner/statuses/1280750981660266497)|
+|09.07.2020|#Aufwachfrage: Was ist dein Trick, um #PowerPoint in Präsentationen besser zu nutzen?<br />(PowerPoint-Trolling darf fü… https://t.co/pafSKuybB6|[Twitter](http://twitter.com/udowiegaertner/statuses/1281110689428504579)|
+|08.07.2020|#Aufwachfrage / #GetAwakeQuestion: How to gently kill good ideas so that great ideas might live?<br />(inspired by a co… https://t.co/Ac58crXrXK|[Twitter](http://twitter.com/udowiegaertner/statuses/1280750981660266497)|
 |07.07.2020|#Aufwachfrage: Wofür machst du das alles eigentlich?|[Twitter](http://twitter.com/udowiegaertner/statuses/1280388582360985600)|
 |06.07.2020|#Aufwachfrage: Wie lange liest du am Stück?|[Twitter](http://twitter.com/udowiegaertner/statuses/1280026191924166659)|
 |03.07.2020|#Aufwachfrage: Welche beiden Städte bilden dein Duo für <br />a) "Warum lästern so viele über diese Stadt, ich finde sie… https://t.co/y3l4JtFJPj|[Twitter](http://twitter.com/udowiegaertner/statuses/1278937917247946752)|
@@ -588,7 +588,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |04.06.2020|#Aufwachfrage: Geht #Datensorgfalt auch ohne #Datensparsamkeit?|[Twitter](http://twitter.com/udowiegaertner/statuses/1268429808595349504)|
 |03.06.2020|#Aufwachfrage: Kann man begeistern ohne sich selber begeistern zu können?|[Twitter](http://twitter.com/udowiegaertner/statuses/1268064980378824705)|
 |02.06.2020|#Aufwachfrage: Welche einzelne Episode eines #Podcast fandest du überragend gut?<br /><br />(Bitte eine einzelne Folge und ke… https://t.co/SLTafxk8c1|[Twitter](http://twitter.com/udowiegaertner/statuses/1267705003873091585)|
-|01.06.2020|#Aufwachfrage: Sagst du <br />a) "Ämasonn" oder b)  "Ammazohn",<br />sagst du<br />c) "Golden Delischass" oder d) "Golden Dehliziu… https://t.co/181Xl5g01r|[Twitter](http://twitter.com/udowiegaertner/statuses/1267342665059840000)|
+|01.06.2020|#Aufwachfrage: Sagst du <br />a) "Ämasonn" oder b) "Ammazohn",<br />sagst du<br />c) "Golden Delischass" oder d) "Golden Dehliziu… https://t.co/181Xl5g01r|[Twitter](http://twitter.com/udowiegaertner/statuses/1267342665059840000)|
 |29.05.2020|#Aufwachfrage: Wie würdest du die #Rasse nennen, der du selber angehörst?<br />("Mensch" mal ausgenommen)|[Twitter](http://twitter.com/udowiegaertner/statuses/1266255534568570893)|
 |28.05.2020|#Aufwachfrage: Gehst du bei Rot über die Ampel, wenn kein Verkehr kommt, obwohl andere Leute neben dir stehen (keine Kinder)?|[Twitter](http://twitter.com/udowiegaertner/statuses/1265893119683432449)|
 |27.05.2020|#Aufwachfrage: Welcher Aspekt deines Jobs wird vermutlich nach dem #Corona #HomeOffice dauerhaft anders sein als vorher?|[Twitter](http://twitter.com/udowiegaertner/statuses/1265530742383263745)|
@@ -608,12 +608,12 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |07.05.2020|#Aufwachfrage: Ist dein Glas eher halb voll oder halb leer, wenn du an einen erfüllten Job denkst?|[Twitter](http://twitter.com/udowiegaertner/statuses/1258282945066000384)|
 |06.05.2020|#Aufwachfrage: Sind dir deine Verwandten manchmal peinlich?|[Twitter](http://twitter.com/udowiegaertner/statuses/1257920594391248896)|
 |05.05.2020|#Aufwachfrage: Könntest du eine Beziehung/Partnerschaft mit Pippi Langstrumpf führen?<br />(Geschlechter- u Altersfragen… https://t.co/MUgez2DAH2|[Twitter](http://twitter.com/udowiegaertner/statuses/1257558191782727681)|
-|04.05.2020|#Aufwachfrage: Wie würdest du es angehen, wenn du für dafür verantwortlich wärst, in Deutschland die  #Corona… https://t.co/1NIak48Q1X|[Twitter](http://twitter.com/udowiegaertner/statuses/1257195804453978112)|
+|04.05.2020|#Aufwachfrage: Wie würdest du es angehen, wenn du für dafür verantwortlich wärst, in Deutschland die #Corona… https://t.co/1NIak48Q1X|[Twitter](http://twitter.com/udowiegaertner/statuses/1257195804453978112)|
 |01.05.2020|#Aufwachfrage: Was ist #Qualität für dich?<br />---<br />(inspiriert vom Buch "Zen und die Kunst ein Motorrad zu warten")|[Twitter](http://twitter.com/udowiegaertner/statuses/1256108644619423744)|
-|30.04.2020|#Aufwachfrage: Würdest du #Wahrheit oder #Pflicht  wählen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1255746208087318528)|
+|30.04.2020|#Aufwachfrage: Würdest du #Wahrheit oder #Pflicht wählen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1255746208087318528)|
 |29.04.2020|#Aufwachfrage: Würden wir als Bevölkerung es auch völlig ohne Vorschriften der Regierung hinkriegen, uns beim Schut… https://t.co/NFlnXdHMsH|[Twitter](http://twitter.com/udowiegaertner/statuses/1255383846889144320)|
 |28.04.2020|#Aufwachfrage: Woraus ziehst du in Zeiten von #SocialDistancing und #HomeOffice deine #Inspiration?|[Twitter](http://twitter.com/udowiegaertner/statuses/1255021468406222848)|
-|27.04.2020|#Aufwachfrage: Warst du im Job schon mal bei der Entstehung einer waschechten #Innovation beteiligt, die es bis  au… https://t.co/F3ImnWJEDh|[Twitter](http://twitter.com/udowiegaertner/statuses/1254659061792022534)|
+|27.04.2020|#Aufwachfrage: Warst du im Job schon mal bei der Entstehung einer waschechten #Innovation beteiligt, die es bis au… https://t.co/F3ImnWJEDh|[Twitter](http://twitter.com/udowiegaertner/statuses/1254659061792022534)|
 |24.04.2020|#Aufwachfrage: Welche deiner #ScrumMaster/#AgileCoach/#ServantLeader Skills funktionieren in deinem Privatleben so ganz und gar nicht?|[Twitter](http://twitter.com/udowiegaertner/statuses/1253573440172417024)|
 |23.04.2020|#Aufwachfrage: Warst du schon mal in deinem #Mordor?|[Twitter](http://twitter.com/udowiegaertner/statuses/1253209536133038080)|
 |22.04.2020|#Aufwachfrage: Wird deine interne Batterie dieser Tage leerer oder voller?|[Twitter](http://twitter.com/udowiegaertner/statuses/1252849445911146497)|
@@ -648,7 +648,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |09.03.2020|#Aufwachfrage: Verhält sich dein Arbeitgeber bezüglich #Corona so, wie du es für richtig und angemessen hältst?|[Twitter](http://twitter.com/udowiegaertner/statuses/1236917207726161920)|
 |06.03.2020|#Aufwachfrage: Wie begrüßt du momentan Menschen (neben dem gesprochenen Wort)?|[Twitter](http://twitter.com/udowiegaertner/statuses/1235829999623483392)|
 |05.03.2020|#Aufwachfrage: Worin könntest du Pionier*in sein oder bist es schon?|[Twitter](http://twitter.com/udowiegaertner/statuses/1235467608998244352)|
-|04.03.2020|#Aufwachfrage:  Wann ist Meckern besser als Ändern?|[Twitter](http://twitter.com/udowiegaertner/statuses/1235105236924215297)|
+|04.03.2020|#Aufwachfrage: Wann ist Meckern besser als Ändern?|[Twitter](http://twitter.com/udowiegaertner/statuses/1235105236924215297)|
 |03.03.2020|#Aufwachfrage: Warum lässt du dich nicht in einer politischen Partei als Kandidat*in aufstellen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1234742861880578049)|
 |02.03.2020|#Aufwachfrage: Bist du kreativ?|[Twitter](http://twitter.com/udowiegaertner/statuses/1234380460622565376)|
 |29.02.2020|#Aufwachfrage: Glaubst du, du wirst dich mit dem Coronavirus anstecken?|[Twitter](http://twitter.com/udowiegaertner/statuses/1233665413684383745)|
@@ -703,9 +703,9 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |24.12.2019|#Aufwachfrage: Was war dein größter Aha-Moment in 2019?|[Twitter](http://twitter.com/udowiegaertner/statuses/1209375669026795521)|
 |23.12.2019|#Aufwachfrage: Ist #Frieden nur die Abwesenheit von #Krieg oder umgekehrt?|[Twitter](http://twitter.com/udowiegaertner/statuses/1209013269316460544)|
 |20.12.2019|#Aufwachfrage: Besteht Hoffnung für die Menschheit?|[Twitter](http://twitter.com/udowiegaertner/statuses/1207926196719230976)|
-|19.12.2019|#Aufwachfrage; Welchen Beruf würden deine Arbeitskolleg*innen vermutlich für dich empfehlen, wenn sie #Berufsberater wären?|[Twitter](http://twitter.com/udowiegaertner/statuses/1207563770899378176)|
+|19.12.2019|#Aufwachfrage: Welchen Beruf würden deine Arbeitskolleg*innen vermutlich für dich empfehlen, wenn sie #Berufsberater wären?|[Twitter](http://twitter.com/udowiegaertner/statuses/1207563770899378176)|
 |18.12.2019|#Aufwachfrage: Was in deinem Alltag ist #erhaben für dich?|[Twitter](http://twitter.com/udowiegaertner/statuses/1207201415199907841)|
-|17.12.2019|#Aufwachfrage: Wie siehst du gerade aus?<br />(Das ist die Einladung zu einem #AufwachfrageSelfie.  Lasst uns heute mal… https://t.co/LSxDeyUy5h|[Twitter](http://twitter.com/udowiegaertner/statuses/1206839016794066945)|
+|17.12.2019|#Aufwachfrage: Wie siehst du gerade aus?<br />(Das ist die Einladung zu einem #AufwachfrageSelfie. Lasst uns heute mal… https://t.co/LSxDeyUy5h|[Twitter](http://twitter.com/udowiegaertner/statuses/1206839016794066945)|
 |16.12.2019|#Aufwachfrage: Warum verbringst du eigentlich so viel Zeit in deiner Twitter-Blase?|[Twitter](http://twitter.com/udowiegaertner/statuses/1206476575761453057)|
 |13.12.2019|#Aufwachfrage: Ist deine Firmen-#Weihnachtsfeier hilfreich?|[Twitter](http://twitter.com/udowiegaertner/statuses/1205389476924731392)|
 |12.12.2019|#Aufwachfrage: Wovor hast du eigentlich solche Angst?|[Twitter](http://twitter.com/udowiegaertner/statuses/1205027070738411521)|
@@ -715,7 +715,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |06.12.2019|#Aufwachfrage: Darf man (erwachsenen) Menschen gegen ihren Willen helfen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1202852684065361921)|
 |05.12.2019|#Aufwachfrage: Wie wahrscheinlich ist es, dass du daheim bleibst, wenn du dich krank fühlst?|[Twitter](http://twitter.com/udowiegaertner/statuses/1202490336414703616)|
 |04.12.2019|#Aufwachfrage: Was bzw. wie erzählst du anderen Menschen von deinen Gefühlen, wenn diese Menschen weder Freunde noch Familie sind?|[Twitter](http://twitter.com/udowiegaertner/statuses/1202128198370299906)|
-|03.12.2019|#Aufwachfrage: Warum reden wir eigentlich über #Mindsets,  wo uns doch beim Verändern unserer Denkmuster niemand so… https://t.co/h1LQ3D9RLo|[Twitter](http://twitter.com/udowiegaertner/statuses/1201765533290582017)|
+|03.12.2019|#Aufwachfrage: Warum reden wir eigentlich über #Mindsets, wo uns doch beim Verändern unserer Denkmuster niemand so… https://t.co/h1LQ3D9RLo|[Twitter](http://twitter.com/udowiegaertner/statuses/1201765533290582017)|
 |02.12.2019|@NielsPflaeging Hast du Lust, die #Aufwachfrage für morgen beizusteuern? Ich wäre sehr neugierig drauf.|[Twitter](http://twitter.com/udowiegaertner/statuses/1201606723741593601)|
 |02.12.2019|#Aufwachfrage: Was ist die für dich bisher spannendste Stelle in deinem #Lebenslauf?|[Twitter](http://twitter.com/udowiegaertner/statuses/1201403179537256448)|
 |29.11.2019|#Aufwachfrage: Wie äußerst du deine #Wut?|[Twitter](http://twitter.com/udowiegaertner/statuses/1200316003265187842)|
@@ -815,7 +815,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |20.07.2019|#Aufwachfrage zum 20. Juli: Hättest du #Hitler ermordet, wenn du an Stelle von Claus Schenk Graf von #Stauffenberg… https://t.co/7x6KUa1OT9|[Twitter](http://twitter.com/udowiegaertner/statuses/1152511761880424448)|
 |19.07.2019|#Aufwachfrage: Welches Ereignis würde heute eine ähnlich große Wirkung bei der Menscheit entfalten wie damals die e… https://t.co/A8jkxT1ZwX|[Twitter](http://twitter.com/udowiegaertner/statuses/1152103289560936448)|
 |18.07.2019|#Aufwachfrage: Bei welchem deiner selbstdefinierten privaten Use Cases hast du dir ein #UXFail konstruiert, das du… https://t.co/90HASBNTjp|[Twitter](http://twitter.com/udowiegaertner/statuses/1151740886709080064)|
-|17.07.2019|#Aufwachfrage: Wie  viele von 10 deiner Ideen verwirklichst du?|[Twitter](http://twitter.com/udowiegaertner/statuses/1151378498369531904)|
+|17.07.2019|#Aufwachfrage: Wie viele von 10 deiner Ideen verwirklichst du?|[Twitter](http://twitter.com/udowiegaertner/statuses/1151378498369531904)|
 |16.07.2019|#Aufwachfrage: Wie klar ist dir dein nächster Karriereschritt schon?|[Twitter](http://twitter.com/udowiegaertner/statuses/1151016131785891841)|
 |15.07.2019|#Aufwachfrage: Wie groß ist dein ungefährer CO2-Fußabdruck?<br />(z.b mit dem #Klimarechner des @WWF_Deutschland: 35 Fra… https://t.co/6OEmD1QTGm|[Twitter](http://twitter.com/udowiegaertner/statuses/1150652741724905472)|
 |12.07.2019|#Aufwachfrage: Was würdest du tun, wenn Geld keine Rolle spielte?|[Twitter](http://twitter.com/udowiegaertner/statuses/1149566582139441152)|
@@ -855,7 +855,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |22.05.2019|#Aufwachfrage: Was braucht es, damit es +10 besser wird?<br />(Danke an @dot_ute für die Frage und den zugehörigen Blogb… https://t.co/K3oG2Lprhv|[Twitter](http://twitter.com/udowiegaertner/statuses/1131084789207977984)|
 |21.05.2019|#Aufwachfrage: Was lohnt es sich, zu zählen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1130723454221725698)|
 |20.05.2019|#Aufwachfrage: Wie bewertest du die Entscheidung des Europäischen Gerichtshofs, wonach ein Arbeitgeber alle Arbeits… https://t.co/LMox2YfLZZ|[Twitter](http://twitter.com/udowiegaertner/statuses/1130360072075403269)|
-|17.05.2019|#Aufwachfrage; Was war diese Woche zum Glück noch gar kein Thema?|[Twitter](http://twitter.com/udowiegaertner/statuses/1129272863180173313)|
+|17.05.2019|#Aufwachfrage: Was war diese Woche zum Glück noch gar kein Thema?|[Twitter](http://twitter.com/udowiegaertner/statuses/1129272863180173313)|
 |16.05.2019|#WakeUpQuestion: What was the hardest thing you experienced in letting go of #Micromanagement?<br />(inspired by the boo… https://t.co/ksSDvQvu48|[Twitter](http://twitter.com/udowiegaertner/statuses/1128910542658265088)|
 |15.05.2019|#Aufwachfrage: Woran erkennst du, ob jemand ein/e gute/r #Projektleiter/#Projektleiterin (bewusst kein #ProductOwner) ist?<br />#PMWelt|[Twitter](http://twitter.com/udowiegaertner/statuses/1128548066770944002)|
 |14.05.2019|#Aufwachfrage: Was muss ein guter Agile Coach mitbringen?<br />(inspiriert durch das Gespräch zwischen @JudithAndresen u… https://t.co/Qnov9ojj0d|[Twitter](http://twitter.com/udowiegaertner/statuses/1128156842981580801)|
@@ -882,7 +882,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |15.04.2019|#Aufwachfrage: Wie kann man sich verletzlich zeigen, ohne verletzt zu werden?<br />(inspiriert durch die Bücher von @BreneBrown)|[Twitter](http://twitter.com/udowiegaertner/statuses/1117676474830606336)|
 |12.04.2019|#Aufwachfrage: Bei welcher Tätigkeit kannst du dir nicht mehr vorstellen, wie du die früher ohne Smartphone hingekriegt hast?|[Twitter](http://twitter.com/udowiegaertner/statuses/1116589266170048512)|
 |11.04.2019|#Aufwachfrage: Was tust du im Job nur heimlich, obwohl es eigentlich etwas Gutes ist?|[Twitter](http://twitter.com/udowiegaertner/statuses/1116226943920345088)|
-|10.04.2019|#Aufwachfrage:  Im wievielten Gang fährst du gerade im Job?<br />(Wortspiele über Automatik- u Elektro-Autos dürfen gerne übersprungen werden).|[Twitter](http://twitter.com/udowiegaertner/statuses/1115864522517094403)|
+|10.04.2019|#Aufwachfrage: Im wievielten Gang fährst du gerade im Job?<br />(Wortspiele über Automatik- u Elektro-Autos dürfen gerne übersprungen werden).|[Twitter](http://twitter.com/udowiegaertner/statuses/1115864522517094403)|
 |09.04.2019|#Aufwachfrage: Wie könnten wir den #Flurfunk in unseren Firmen in etwas überwiegend Positives hacken?<br />#CultureHacking #newWork|[Twitter](http://twitter.com/udowiegaertner/statuses/1115502099595440128)|
 |08.04.2019|#Aufwachfrage: Was würden deine Mitmenschen als deinen #SignatureMove bezeichnen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1115139792646365184)|
 |05.04.2019|#Aufwachfrage: Welche Art #Klimawandel findet momentan in deiner Firma statt?|[Twitter](http://twitter.com/udowiegaertner/statuses/1114052582887034880)|
@@ -921,11 +921,11 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |18.02.2019|#Aufwachfrage: Wobei bist du zuletzt über dich hinausgwachsen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1097397858578415617)|
 |15.02.2019|#Aufwachfrage: Über welches schlecht bedienenbare Detail in den Softwares, die du jeden Tag im Job benutzt, stolper… https://t.co/vzweS8un64|[Twitter](http://twitter.com/udowiegaertner/statuses/1096311214613938177)|
 |14.02.2019|#Aufwachfrage: Was sollten wir wie umbenennen, um es besser zu machen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1095948356730396672)|
-|13.02.2019|#Aufwachfrage: What #value  needs your attention today?<br />(thanks for the inspiration to @YvesHanoulle)… https://t.co/pwlTLBsxE9|[Twitter](http://twitter.com/udowiegaertner/statuses/1095581333663961088)|
+|13.02.2019|#Aufwachfrage: What #value needs your attention today?<br />(thanks for the inspiration to @YvesHanoulle)… https://t.co/pwlTLBsxE9|[Twitter](http://twitter.com/udowiegaertner/statuses/1095581333663961088)|
 |11.02.2019|#Aufwachfrage: In welcher Hinsicht hast du Moos angesetzt? https://t.co/GmSJqJn4nn|[Twitter](http://twitter.com/udowiegaertner/statuses/1094861100514983936)|
 |08.02.2019|#Aufwachfrage: Was geht gar nicht?|[Twitter](http://twitter.com/udowiegaertner/statuses/1093773930081464320)|
 |07.02.2019|#Aufwachfrage: Welches Statement würdest du in deiner Antrittsrede als Generalsekretär*in der Vereinten Nationen au… https://t.co/3LVMbPicR5|[Twitter](http://twitter.com/udowiegaertner/statuses/1093411580816080896)|
-|06.02.2019|@MkKueper @mytaxi Top #UX: U-Bahn-Pricing Mexico City -&gt; Token einwerfen (nur EIN Preis), fahren, bis man irgendein… https://t.co/9psPFLeUQn|[Twitter](http://twitter.com/udowiegaertner/statuses/1093229265045413892)|
+|06.02.2019|@MkKueper @mytaxi Top #UX: U-Bahn-Pricing Mexico City -> Token einwerfen (nur EIN Preis), fahren, bis man irgendein… https://t.co/9psPFLeUQn|[Twitter](http://twitter.com/udowiegaertner/statuses/1093229265045413892)|
 |06.02.2019|#Aufwachfrage: Bist du kreativer, wenn du nicht mit vertrauten, sondern mit fremden Menschen Ideen spinnst?|[Twitter](http://twitter.com/udowiegaertner/statuses/1093049183420981249)|
 |05.02.2019|#Aufwachfrage: Ist #Leidensdruck eigentlich etwas Gutes oder etwa Schlechtes?|[Twitter](http://twitter.com/udowiegaertner/statuses/1092686786235650048)|
 |04.02.2019|#Aufwachfrage: Woher weißt du, was wirklich #wichtig ist?<br />(inspiriert durch einen Artikel in der @SZ) #priorisierung|[Twitter](http://twitter.com/udowiegaertner/statuses/1092324388849049600)|
@@ -1080,7 +1080,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |16.07.2018|#Aufwachfrage: Wenn deine Arbeit dir wie Magie von der Hand geht, dann ist es wie...?<br />(inspiriert vom Konzept #CleanLanguage)|[Twitter](http://twitter.com/udowiegaertner/statuses/1018744605485957120)|
 |13.07.2018|#Aufwachfrage: Welchen Alltagsgegenstand würdest du am liebsten sofort verbessern, weil er nicht gut genug funktion… https://t.co/5t3nA1UuBU|[Twitter](http://twitter.com/udowiegaertner/statuses/1017676013852155904)|
 |12.07.2018|#Aufwachfrage: Wie entrümpelst du deinen Kopf?|[Twitter](http://twitter.com/udowiegaertner/statuses/1017295086684721153)|
-|11.07.2018|#Aufwachfrage: Wie leicht bzw.  schwer fallen dir Veränderungen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1016932613959962625)|
+|11.07.2018|#Aufwachfrage: Wie leicht bzw. schwer fallen dir Veränderungen?|[Twitter](http://twitter.com/udowiegaertner/statuses/1016932613959962625)|
 |10.07.2018|#Aufwachfrage: In welchen Situationen im Job bist du schon einmal in der #Vorrunde ausgeschieden, obwohl du eigentl… https://t.co/ooepAXv74m|[Twitter](http://twitter.com/udowiegaertner/statuses/1016570231542681600)|
 |09.07.2018|#Aufwachfrage: Was müsste sich ändern, damit es uns möglich wäre, für im Mittelmeer ums Überleben kämpfende… https://t.co/r1IPzfpvCD|[Twitter](http://twitter.com/udowiegaertner/statuses/1016207849993666565)|
 |06.07.2018|#Aufwachfrage: Wie oft pro Tag bist du wirklich "präsent"?|[Twitter](http://twitter.com/udowiegaertner/statuses/1015120745326837762)|
@@ -1111,7 +1111,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |01.06.2018|#Aufwachfrage (vor allem für Menschen in #Bayern): Würdest du als Nicht-Christ an christlichen Feiertagen (die dich… https://t.co/zdlpxST7TW|[Twitter](http://twitter.com/udowiegaertner/statuses/1002437159259983873)|
 |31.05.2018|#Aufwachfrage: Fühlst du dich gerade als #Mentor/ #Mentorin für jemanden?<br />#mentoring|[Twitter](http://twitter.com/udowiegaertner/statuses/1002103515362283520)|
 |30.05.2018|#Aufwachfrage: Wie oft hattest du in deinem Leben schon jemanden, den du als #Mentor bezeichnen könntest?<br />(inspirie… https://t.co/wxTS85TVuq|[Twitter](http://twitter.com/udowiegaertner/statuses/1001712422376402945)|
-|29.05.2018|#Aufwachfrage: Welcher Kauf von &lt;100€ hat dein Leben positiv verändert?<br />(inspiriert durch den Podcast… https://t.co/badpJM9DUL|[Twitter](http://twitter.com/udowiegaertner/statuses/1001349924175470592)|
+|29.05.2018|#Aufwachfrage: Welcher Kauf von <100€ hat dein Leben positiv verändert?<br />(inspiriert durch den Podcast… https://t.co/badpJM9DUL|[Twitter](http://twitter.com/udowiegaertner/statuses/1001349924175470592)|
 |28.05.2018|#Aufwachfrage: Welche #Verschwörungstheorie fehlt uns noch?|[Twitter](http://twitter.com/udowiegaertner/statuses/1000987618954432513)|
 |25.05.2018|#Aufwachfrage: Was wäre dein Thema, wenn du 20min vor dem Deutschen Bundestag sprechen dürftest?|[Twitter](http://twitter.com/udowiegaertner/statuses/999900520293715968)|
 |24.05.2018|#Aufwachfrage: Was empört dich?|[Twitter](http://twitter.com/udowiegaertner/statuses/999538078070067200)|
@@ -1121,7 +1121,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |18.05.2018|#Aufwachfrage: Wie groß ist der Anteil, den deine Firmenumgebung an deiner Leistung/Wirkung hat?|[Twitter](http://twitter.com/udowiegaertner/statuses/997363704692961280)|
 |17.05.2018|#Aufwachfrage: Was hast du dieser Tage auf dem Herzen?|[Twitter](http://twitter.com/udowiegaertner/statuses/997001281175683073)|
 |16.05.2018|#Aufwachfrage: Wen du einen #Friedensnobelpreis für dein Umfeld vergeben könntest, was wären deine Entscheidungskriterien?|[Twitter](http://twitter.com/udowiegaertner/statuses/996638927334363136)|
-|15.05.2018|#Aufwachfrage: Gibt es mehr Probleme ohne Lösung oder mehr Lösungen ohne Problem ?<br />(Danke an @fabianschiller für die Frage).|[Twitter](http://twitter.com/udowiegaertner/statuses/996276514026147840)|
+|15.05.2018|#Aufwachfrage: Gibt es mehr Probleme ohne Lösung oder mehr Lösungen ohne Problem?<br />(Danke an @fabianschiller für die Frage).|[Twitter](http://twitter.com/udowiegaertner/statuses/996276514026147840)|
 |14.05.2018|#Aufwachfrage: Wie arbeitet man mit Personen zusammen, mit denen man keine gemeinsame Sprache findet?<br />(by @Herrloesch)|[Twitter](http://twitter.com/udowiegaertner/statuses/995914128865812480)|
 |11.05.2018|#Aufwachfrage: Was können deine Freunde, was dein Chef auch können sollte?|[Twitter](http://twitter.com/udowiegaertner/statuses/994826978653065216)|
 |10.05.2018|#Aufwachfrage: Welche offizielle #Policy bzw. Regel in deinem Unternehmen ist hochgradig kontraproduktiv?|[Twitter](http://twitter.com/udowiegaertner/statuses/994464565688721408)|
@@ -1147,7 +1147,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |13.04.2018|#Aufwachfrage: Findest du dich schön?|[Twitter](http://twitter.com/udowiegaertner/statuses/984680167800008704)|
 |12.04.2018|#Aufwachfrage: Was würdest du in einen #Glückskeks schreiben?|[Twitter](http://twitter.com/udowiegaertner/statuses/984317722212347905)|
 |11.04.2018|#Aufwachfrage: Welcher Typus Mensch würde deinem Team als Ergänzung gut tun?|[Twitter](http://twitter.com/udowiegaertner/statuses/983955313178050560)|
-|10.04.2018|#Aufwachfrage; Was ist das Beste und was das Schlechteste, das du über deinen aktuellen Job sagen kannst?|[Twitter](http://twitter.com/udowiegaertner/statuses/983592916408045568)|
+|10.04.2018|#Aufwachfrage: Was ist das Beste und was das Schlechteste, das du über deinen aktuellen Job sagen kannst?|[Twitter](http://twitter.com/udowiegaertner/statuses/983592916408045568)|
 |09.04.2018|#Aufwachfrage: Wie kann man sein eigenes Tempo gehen und trotzdem gemeinsam unterwegs sein - egal, ob im Job oder p… https://t.co/nYMEZl93ur|[Twitter](http://twitter.com/udowiegaertner/statuses/983230576852422656)|
 |06.04.2018|#Aufwachfrage: Was macht für dich den Wert deines persönlichen Netzwerks aus?<br />#networking #wol #workingOutLoud|[Twitter](http://twitter.com/udowiegaertner/statuses/982143416644485120)|
 |05.04.2018|#Aufwachfrage: Ist es für dich zwingend, die Strategie deiner Firma mitzutragen, um motiviert und mit Volldampf arbeiten zu können?|[Twitter](http://twitter.com/udowiegaertner/statuses/981781070336217089)|
@@ -1181,7 +1181,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |22.02.2018|#Aufwachfrage: Was lässt deine Augen leuchten?|[Twitter](http://twitter.com/udowiegaertner/statuses/966575830691385344)|
 |21.02.2018|#Aufwachfrage: Bist du lieber Lehrer/-in oder Schüler/-in, wenn du nur eins von beiden haben kannst?|[Twitter](http://twitter.com/udowiegaertner/statuses/966213505765576704)|
 |20.02.2018|#Aufwachfrage: Was hast du zum Spaß gemacht, als du ca. zehn Jahre alt warst? Machst du das noch immer?<br />(inspired b… https://t.co/sHjprCVsfl|[Twitter](http://twitter.com/udowiegaertner/statuses/965851022475264000)|
-|19.02.2018|#Aufwachfrage: Was ist die härteste  Lektion, die du bisher lernen musstest?<br />(inspired by the Podcast „The Coaching… https://t.co/qsSZskGGHY|[Twitter](http://twitter.com/udowiegaertner/statuses/965488674648612865)|
+|19.02.2018|#Aufwachfrage: Was ist die härteste Lektion, die du bisher lernen musstest?<br />(inspired by the Podcast „The Coaching… https://t.co/qsSZskGGHY|[Twitter](http://twitter.com/udowiegaertner/statuses/965488674648612865)|
 |16.02.2018|#Aufwachfrage: Wie sieht deine Schöpfkelle zum #Hoffnung schöpfen aus?<br />#Hoffnungsschoepfkelle|[Twitter](http://twitter.com/udowiegaertner/statuses/964401513845018625)|
 |15.02.2018|#Aufwachfrage: Lieber andere inspirieren oder selber inspiriert werden, wenn du dich für eins von beiden entscheiden müsstest?<br />#inspiration|[Twitter](http://twitter.com/udowiegaertner/statuses/964039105658212352)|
 |14.02.2018|#Aufwachfrage: Wie schaffst du es, dass wichtige #Kommunikation stattfindet, obwohl niemand Lust darauf zu haben scheint?|[Twitter](http://twitter.com/udowiegaertner/statuses/963676709844324352)|
@@ -1191,12 +1191,12 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |07.02.2018|#Aufwachfrage: Was hattest du schon früher erkannt als die meisten?|[Twitter](http://twitter.com/udowiegaertner/statuses/961140022136180736)|
 |06.02.2018|#Aufwachfrage: Wie "unlernst" du unerwünschte bzw. nicht länger erwünschte Verhaltensweisen?|[Twitter](http://twitter.com/udowiegaertner/statuses/960777648728412165)|
 |05.02.2018|#Aufwachfrage: Wie lange dauert es bei einer dir zugefügten mittelschweren mentalen Verletzung, bis du dem "Missetäter" vergibst?<br />#vergebung|[Twitter](http://twitter.com/udowiegaertner/statuses/960415193615491072)|
-|02.02.2018|#BarelyAwakeQuestion: If you wake up in the morning and you had an amazing "wet" dream about #Agile,  what would ha… https://t.co/FEx1nz1OEr|[Twitter](http://twitter.com/udowiegaertner/statuses/959328109265813504)|
-|01.02.2018|#BarelyAwakeQuestion: If you wake up in the morning and you had a really bad weird dream about #Agile,  what would… https://t.co/i9h0sw8m43|[Twitter](http://twitter.com/udowiegaertner/statuses/958965710310567938)|
+|02.02.2018|#BarelyAwakeQuestion: If you wake up in the morning and you had an amazing "wet" dream about #Agile, what would ha… https://t.co/FEx1nz1OEr|[Twitter](http://twitter.com/udowiegaertner/statuses/959328109265813504)|
+|01.02.2018|#BarelyAwakeQuestion: If you wake up in the morning and you had a really bad weird dream about #Agile, what would… https://t.co/i9h0sw8m43|[Twitter](http://twitter.com/udowiegaertner/statuses/958965710310567938)|
 |31.01.2018|#BarelyAwakeQuestion: What happened during your last #flow moment in one of your business #meetings?<br />#Aufwachfrage|[Twitter](http://twitter.com/udowiegaertner/statuses/958603310872834053)|
 |30.01.2018|#BarelyAwakeQuestion: When was the last time, a #meeting felt like a complete waste of time to you?… https://t.co/KjFUXCF9Pl|[Twitter](http://twitter.com/udowiegaertner/statuses/958240967005532160)|
 |29.01.2018|#BarelyAwakeQuestion: What was the last Aha-Moment for you?<br />#aha #AhaMoment #Aufwachfrage|[Twitter](http://twitter.com/udowiegaertner/statuses/957878483287359488)|
-|26.01.2018|#BsrelyAwakeQuestion: What is the first indicator für you that's something wrong in your  team?<br />#Aufwachfrage|[Twitter](http://twitter.com/udowiegaertner/statuses/956781166929108992)|
+|26.01.2018|#BarelyAwakeQuestion: What is the first indicator für you that's something wrong in your team?<br />#Aufwachfrage|[Twitter](http://twitter.com/udowiegaertner/statuses/956781166929108992)|
 |25.01.2018|#Aufwachfrage: Zu welcher Gelegenheit hast du zuletzt im Job absichtlich alberne oder absurde Geräusche gemacht?|[Twitter](http://twitter.com/udowiegaertner/statuses/956431183788892160)|
 |24.01.2018|#Aufwachfrage: Was hast du aufgegeben, obwohl es dir eigentlich gut gefallen hat?<br />CC @AufwachBot|[Twitter](http://twitter.com/udowiegaertner/statuses/956076461311610881)|
 |22.08.2017|Hi Freunde der #Aufwachfrage. Wie taugt euch der @AufwachBot, den @oliverlorenz während meiner Offline-Zeit ins Leben gerufen hat?|[Twitter](http://twitter.com/udowiegaertner/statuses/899882638693081088)|
@@ -1237,7 +1237,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |18.05.2017|#Aufwachfrage: Wo beginnt Selbstrespekt?|[Twitter](http://twitter.com/udowiegaertner/statuses/865092104892141568)|
 |17.05.2017|#Aufwachfrage: Welchen Fehler hast du schon am häufigsten gemacht?|[Twitter](http://twitter.com/udowiegaertner/statuses/864729747368153088)|
 |16.05.2017|#Aufwachfrage: Was lässt dich leise werden?|[Twitter](http://twitter.com/udowiegaertner/statuses/864367328661721088)|
-|15.05.2017|#Aufwachfrage; Welche deiner Eigenarten könnte man zum Schmunzeln finden?|[Twitter](http://twitter.com/udowiegaertner/statuses/864004926413967360)|
+|15.05.2017|#Aufwachfrage: Welche deiner Eigenarten könnte man zum Schmunzeln finden?|[Twitter](http://twitter.com/udowiegaertner/statuses/864004926413967360)|
 |12.05.2017|#Aufwachfrage: Was im wahren Leben hättest du anstatt in 3D lieber in 2D?|[Twitter](http://twitter.com/udowiegaertner/statuses/862917808631492608)|
 |11.05.2017|#Aufwachfrage: Was würdest du auf die "Safety-Card" in deinem Team-Raum schreiben? https://t.co/7k1r3CeMC2|[Twitter](http://twitter.com/udowiegaertner/statuses/862555398401912832)|
 |10.05.2017|#Aufwachfrage: Was ist deine Definition von "Agilität" im beruflichen Kontext?<br />#Agile|[Twitter](http://twitter.com/udowiegaertner/statuses/862193035869913088)|
@@ -1254,13 +1254,13 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |24.04.2017|#Aufwachfrage: Wie Menschenzentriert ist dein Job-Alltag auf einer Skala von 1 bis max. 10?|[Twitter](http://twitter.com/udowiegaertner/statuses/856394824781627392)|
 |21.04.2017|#Aufwachfrage: Worauf bist du neidisch?|[Twitter](http://twitter.com/udowiegaertner/statuses/855307616645337088)|
 |19.04.2017|#Aufwachfrage: Woran merkt man in Gesellschaft höflicher Menschen, dass man sich wie ein arroganter Arsch benimmt?|[Twitter](http://twitter.com/udowiegaertner/statuses/854582853073600512)|
-|18.04.2017|#Aufwachfrage: Was würdest mit  Abraham Lincoln besprechen, wenn sich bei Starbucks ein kleines Gespräch ergäbe?|[Twitter](http://twitter.com/udowiegaertner/statuses/854220487454576640)|
+|18.04.2017|#Aufwachfrage: Was würdest mit Abraham Lincoln besprechen, wenn sich bei Starbucks ein kleines Gespräch ergäbe?|[Twitter](http://twitter.com/udowiegaertner/statuses/854220487454576640)|
 |17.04.2017|#Aufwachfrage: Würdest du eins von zehn Tickets weltweit für #Unsterblichkeit annehmen?|[Twitter](http://twitter.com/udowiegaertner/statuses/853858097151922176)|
 |14.04.2017|#Aufwachfrage: Zu welchem Thema bist du heute komplett anderer Meinung als zu deiner Teenager-Zeit?|[Twitter](http://twitter.com/udowiegaertner/statuses/852770930656804869)|
 |13.04.2017|#Aufwachfrage: Kriegst du privat oder beruflich mehr gebacken?|[Twitter](http://twitter.com/udowiegaertner/statuses/852408537523400704)|
 |12.04.2017|#Aufwachfrage: Wo ist deine rote Linie in Sachen Selbstrespekt?|[Twitter](http://twitter.com/udowiegaertner/statuses/852046215231320065)|
 |11.04.2017|#Aufwachfrage: Woran merkst du, dass du im Job auf Reserve fährst?|[Twitter](http://twitter.com/udowiegaertner/statuses/851683775885058048)|
-|10.04.2017|#Aufwachfrage:Muss man eigentlich echt immer noch besser werden?|[Twitter](http://twitter.com/udowiegaertner/statuses/851321351260471297)|
+|10.04.2017|#Aufwachfrage: Muss man eigentlich echt immer noch besser werden?|[Twitter](http://twitter.com/udowiegaertner/statuses/851321351260471297)|
 |07.04.2017|#Aufwachfrage: Was ist der für dich langweiligste Bestandteil deines Jobs?|[Twitter](http://twitter.com/udowiegaertner/statuses/850234295390056452)|
 |06.04.2017|#Aufwachfrage: Welche unsichtbaren Verbotsschilder musst du ganz dringend aus deinem Unternehmen entfernen?|[Twitter](http://twitter.com/udowiegaertner/statuses/849871883805786112)|
 |05.04.2017|#Aufwachfrage: Worin bist du perfektionistisch?|[Twitter](http://twitter.com/udowiegaertner/statuses/849509486314364928)|
@@ -1303,7 +1303,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |14.02.2017|#Aufwachfrage: #Lego oder #Playmobil?|[Twitter](http://twitter.com/udowiegaertner/statuses/831405165655756800)|
 |13.02.2017|#Aufwachfrage: Was aus den guten alten Zeiten würdest du gerne wieder haben? Warum tust du es nicht einfach diese Woche? (by @ArminSchubert)|[Twitter](http://twitter.com/udowiegaertner/statuses/831042766171955200)|
 |10.02.2017|#Aufwachfrage: Welche deiner Macken findest du eigentlich liebenswert?|[Twitter](http://twitter.com/udowiegaertner/statuses/829955622862991361)|
-|09.02.2017|#Aufwachfrage: Wofür stehst du - auch wenn"s weh tut?|[Twitter](http://twitter.com/udowiegaertner/statuses/829593203020029952)|
+|09.02.2017|#Aufwachfrage: Wofür stehst du - auch wenn's weh tut?|[Twitter](http://twitter.com/udowiegaertner/statuses/829593203020029952)|
 |08.02.2017|#Aufwachfrage: War gestern eher Komödie oder Tragödie bei dir?|[Twitter](http://twitter.com/udowiegaertner/statuses/829230887481069568)|
 |07.02.2017|#Aufwachfrage: Wie schaffst du es, Vorurteile abzuschütteln?|[Twitter](http://twitter.com/udowiegaertner/statuses/828868401481281537)|
 |06.02.2017|#Aufwachfrage: Welche gute Tat, die DIR jemand tun wollte, hast du nicht zugelassen?|[Twitter](http://twitter.com/udowiegaertner/statuses/828506136634605568)|
@@ -1311,7 +1311,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |02.02.2017|#Aufwachfrage: Woran bist du heute schuld?<br />Danke für die Frage an @dhommel.|[Twitter](http://twitter.com/udowiegaertner/statuses/827056513915170816)|
 |01.02.2017|#Aufwachfrage: Was sollte dir eigentlich "egaler" sein?|[Twitter](http://twitter.com/udowiegaertner/statuses/826694072966512642)|
 |31.01.2017|#Aufwachfrage: Wovor drückst du dich?|[Twitter](http://twitter.com/udowiegaertner/statuses/826331690213711872)|
-|30.01.2017|#Aufwachfrage: Wie wäre deine Strategie als #ScrumMaster, wenn die genialen Coder Max &amp; Moritz im Team wären + Chao… https://t.co/8gTdpynvgK|[Twitter](http://twitter.com/udowiegaertner/statuses/825969385051414528)|
+|30.01.2017|#Aufwachfrage: Wie wäre deine Strategie als #ScrumMaster, wenn die genialen Coder Max & Moritz im Team wären + Chao… https://t.co/8gTdpynvgK|[Twitter](http://twitter.com/udowiegaertner/statuses/825969385051414528)|
 |27.01.2017|#Aufwachfrage: Würdest du bei einem #OpenSpace eine Session besuchen, in der ausschließlich Aufwachfragen diskutiert würden?|[Twitter](http://twitter.com/udowiegaertner/statuses/824882243281641472)|
 |26.01.2017|#Aufwachfrage: Womit sollte dein #Betriebsrat endlich aufhören, was endlich anfangen und was beibehalten?|[Twitter](http://twitter.com/udowiegaertner/statuses/824519817516449792)|
 |25.01.2017|#Aufwachfrage: Für welches Thema sollten wir ein eigenes Ministerium gründen?|[Twitter](http://twitter.com/udowiegaertner/statuses/824157390908063746)|
@@ -1409,7 +1409,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |09.09.2016|#Aufwachfrage: Warum ist gerade heute ein besonderer Tag für dich?|[Twitter URL](https://twitter.com/udowiegaertner/status/774132790564532224)|
 |08.09.2016|#Aufwachfrage: Angenommen, die Welt wurde genau so erschaffen, wie es die #Bibel schreibt. Ist #Gott dabei #agil vorgegangen?|[Twitter URL](https://twitter.com/udowiegaertner/status/773770357836840960)|
 |07.09.2016|#Aufwachfrage: Was ist gut an #Traurigkeit?|[Twitter URL](https://twitter.com/udowiegaertner/status/773407958206210048)|
-|06.09.2016|#Aufwachfrage: Wie bringt du  Geist, Kreativität und Kommunikation auf Betriebstemperatur? https://t.co/z1qi2bLXLA|[Twitter URL](https://twitter.com/udowiegaertner/status/773045595766460417)|
+|06.09.2016|#Aufwachfrage: Wie bringt du Geist, Kreativität und Kommunikation auf Betriebstemperatur? https://t.co/z1qi2bLXLA|[Twitter URL](https://twitter.com/udowiegaertner/status/773045595766460417)|
 |05.09.2016|#Aufwachfrage: Was sind drei positive Situationen, die dir die letzten 3 Wochen passiert sind?|[Twitter URL](https://twitter.com/udowiegaertner/status/772683180553928704)|
 |04.09.2016|#Aufwachfrage: Wie lange dauert es, wenn Du nachtragend bist?|[Twitter URL](https://twitter.com/udowiegaertner/status/772418347782799360)|
 |12.08.2016|#Aufwachfrage: Wie ist es, wenn du lächelst, obwohl es schmerzt?|[Twitter URL](https://twitter.com/udowiegaertner/status/763985956458246144)|
@@ -1480,7 +1480,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |30.04.2016|#Aufwachfrage: Was ist eigentlich Respekt für Dich?|[Twitter URL](https://twitter.com/udowiegaertner/status/726300513805975552)|
 |29.04.2016|#Einschlaffrage: Warst Du heute da? Woran hast Du das gemerkt? / #Aufwachfrage|[Twitter URL](https://twitter.com/udowiegaertner/status/726110937049108480)|
 |29.04.2016|#Aufwachfrage: Bist Du lieber anspruchsvoll oder zufrieden?|[Twitter URL](https://twitter.com/udowiegaertner/status/725932445682425856)|
-|27.04.2016|#Aufwachfrage: Was ist Dein persönliches  Rezept, um Dein Gemüt  widerstandsfähiger zu machen? #resilience|[Twitter URL](https://twitter.com/udowiegaertner/status/725212504071245827)|
+|27.04.2016|#Aufwachfrage: Was ist Dein persönliches Rezept, um Dein Gemüt widerstandsfähiger zu machen? #resilience|[Twitter URL](https://twitter.com/udowiegaertner/status/725212504071245827)|
 |26.04.2016|#Aufwachfrage: Wäre es gut, weniger zu tun anstatt immer noch mehr? https://t.co/sjD6v2KMbo|[Twitter URL](https://twitter.com/udowiegaertner/status/724854405833592833)|
 |25.04.2016|#Aufwachfrage: Was ist #Mut für Dich?|[Twitter URL](https://twitter.com/udowiegaertner/status/724487949874806785)|
 |22.04.2016|#Aufwachfrage: Warum schauen wir uns zur Unterhaltung Filme an, in denen Menschen getötet werden?|[Twitter URL](https://twitter.com/udowiegaertner/status/723396883561869313)|
@@ -1506,7 +1506,7 @@ Feedback and ideas are very welcome to Udo via [LinkedIn](https://www.linkedin.c
 |27.01.2016|#Aufwachfrage: Wenn du an deinen gestrigen Tag denkst, welches Gefühl löst diese Erinnerung bei dir aus?|[Twitter URL](https://twitter.com/udowiegaertner/status/692246367427805189)|
 |26.01.2016|#Aufwachfrage: Würdest du dich spontan mögen, wenn du dich heute zufällig irgendwo kennenlernen würdest?|[Twitter URL](https://twitter.com/udowiegaertner/status/691882382731972608)|
 |25.01.2016|#Aufwachfrage: Wie wahrscheinlich ist es, dass Du heute einen Fremden anlächeln wirst? #Lächeln aus Höflichkeit alleine ist nicht gemeint.|[Twitter URL](https://twitter.com/udowiegaertner/status/691525782796156932)|
-|22.01.2016|Aufwachfrage:  Was sagt Dein Bauch, wenn du an den Tag denkst, der heute vor Dir liegt? Hör genau hin. #Aufwachfrage|[Twitter URL](https://twitter.com/udowiegaertner/status/690435103806255104)|
+|22.01.2016|Aufwachfrage: Was sagt Dein Bauch, wenn du an den Tag denkst, der heute vor Dir liegt? Hör genau hin. #Aufwachfrage|[Twitter URL](https://twitter.com/udowiegaertner/status/690435103806255104)|
 |20.01.2016|#Aufwachfrage: Welchen Satz an #Wertschätzung müsstest du hören, um vor Freude einen Luftsprung zu machen? https://t.co/3RSzPQPrJf|[Twitter URL](https://twitter.com/udowiegaertner/status/689709056118931456)|
 |14.01.2016|Aufwachfrage: Was wäre, wenn Deine Arbeit niemand täte? #aufwachfrage|[Twitter URL](https://twitter.com/udowiegaertner/status/687534859183624192)|
 |17.12.2015|Aufwachfrage: Was macht Dich juchzen vor Lebensfreude? Wie lange musstest Du für die Antwort überlegen? #aufwachfrage|[Twitter URL](https://twitter.com/udowiegaertner/status/677379049812066305)|
