@@ -1,0 +1,54 @@
+name: Aufwachfrage archivieren
+
+on:
+  workflow_dispatch:
+    inputs:
+      text:
+        description: "Vollständiger Text der Aufwachfrage"
+        required: true
+        type: string
+      url:
+        description: "Link zum LinkedIn-Post"
+        required: true
+        type: string
+      date:
+        description: "Datum TT.MM.JJJJ (leer = heute)"
+        required: false
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: aufwachfrage-archiv
+  cancel-in-progress: false
+
+jobs:
+  add:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Zeile in README einfügen
+        id: add
+        env:
+          AWF_TEXT: ${{ inputs.text }}
+          AWF_URL: ${{ inputs.url }}
+          AWF_DATE: ${{ inputs.date }}
+        run: python3 .github/scripts/add_aufwachfrage.py README.md
+
+      - name: Commit und Push
+        if: steps.add.outputs.changed == 'true'
+        env:
+          AWF_DATE: ${{ steps.add.outputs.date }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Aufwachfrage vom ${AWF_DATE} archivieren"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
+          exit 1
