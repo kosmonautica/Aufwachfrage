@@ -1,0 +1,29 @@
+name: Neue Aufwachfrage
+description: Eine neue Aufwachfrage ins Archiv eintragen
+title: "Aufwachfrage"
+labels: ["aufwachfrage"]
+body:
+  - type: textarea
+    id: text
+    attributes:
+      label: Text
+      description: Den vollständigen Text des LinkedIn-Posts einfügen (Zeilenumbrüche bleiben erhalten).
+      placeholder: "#Aufwachfrage: …"
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      description: Link zum Post (in LinkedIn „Teilen“ → „Link kopieren“).
+      placeholder: https://www.linkedin.com/posts/…
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Datum
+      description: Nur ausfüllen, wenn es nicht heute ist (TT.MM.JJJJ).
+      placeholder: TT.MM.JJJJ
+    validations:
+      required: false
