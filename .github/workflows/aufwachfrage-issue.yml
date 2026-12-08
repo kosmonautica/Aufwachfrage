@@ -1,0 +1,76 @@
+name: Aufwachfrage aus Formular archivieren
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: aufwachfrage-archiv
+  cancel-in-progress: false
+
+jobs:
+  add:
+    # Nur Formulare mit dem Label "aufwachfrage", die der Repository-Besitzer selbst angelegt hat
+    if: >-
+      github.event.issue.user.login == github.repository_owner &&
+      contains(github.event.issue.labels.*.name, 'aufwachfrage')
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Formular auslesen
+        env:
+          ISSUE_BODY: ${{ github.event.issue.body }}
+        run: python3 .github/scripts/parse_issue_form.py
+
+      - name: Zeile in README einfügen
+        id: add
+        run: |
+          set -o pipefail
+          python3 .github/scripts/add_aufwachfrage.py README.md 2>&1 | tee /tmp/add.log
+
+      - name: Commit und Push
+        if: steps.add.outputs.changed == 'true'
+        env:
+          AWF_DATE_OUT: ${{ steps.add.outputs.date }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898299+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "Aufwachfrage vom ${AWF_DATE_OUT} archivieren (#${ISSUE_NUMBER})"
+          for i in 1 2 3; do
+            git push && exit 0
+            git pull --rebase
+          done
+          exit 1
+
+      - name: Rückmeldung und Issue schließen
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          CHANGED: ${{ steps.add.outputs.changed }}
+        run: |
+          if [ "$CHANGED" = "true" ]; then
+            msg="Archiviert ✓"
+          else
+            msg="Dieser Post ist schon im Archiv, es wurde nichts geändert."
+          fi
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body "$msg"
+          gh issue close "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY"
+
+      - name: Fehler melden
+        if: failure()
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+          RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+        run: |
+          err=$(grep -h '::error::' /tmp/add.log 2>/dev/null | sed 's/::error:://' || true)
+          [ -n "$err" ] || err="Unbekannter Fehler, Details im Log."
+          printf 'Konnte nicht archiviert werden: %s\n\nLog: %s\n\nFormular korrigieren und neu anlegen (dieses Issue kann geschlossen werden).\n' "$err" "$RUN_URL" > /tmp/msg.txt
+          gh issue comment "$ISSUE_NUMBER" --repo "$GITHUB_REPOSITORY" --body-file /tmp/msg.txt
