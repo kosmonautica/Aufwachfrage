@@ -35,6 +35,7 @@ Feedback und Ideen sehr gerne an Udo via [LinkedIn](https://www.linkedin.com/in/
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
+|14.12.2026|#Aufwachfrage: Wie leicht fängst du Feuer und wie lang brennst du dann üblicherweise?|[LinkedIn](https://lnkd.in/p/ev5ajkaR)|
 |11.12.2026|#Aufwachfrage: Wie sehr traust du dich, im Job cringe zu sein?|[LinkedIn](https://lnkd.in/p/esEAiZMd)|
 |10.12.2026|#Aufwachfrage: Wo in deinem Arbeitsumfeld ist der Funke aus der Zeit der Unternehmensgründung noch spürbar?|[LinkedIn](https://lnkd.in/p/e77gTTPf)|
 |09.12.2026|#Aufwachfrage: Womit fütterst du dieser Tage deinen Optimismus?|[LinkedIn](https://lnkd.in/p/eUGsn9s7)|
