@@ -35,6 +35,7 @@ Feedback und Ideen sehr gerne an Udo via [LinkedIn](https://www.linkedin.com/in/
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
+|15.12.2026|[#Aufwachfrage](https://github.com/kosmonautica/Aufwachfrage/issues/new?template=aufwachfrage.yml#Aufwachfrage): Wie gut kannst du Monotasking?<br /><br />Nicht Podcast hören UND gleichzeitig den Abwasch machen.<br />Nicht auf der Toilette sitzen UND lesen.<br />Nicht alleine essen UND die News checken.<br />Nicht ein Dokument schreiben UND gleichzeitig Teams-Nachrichten beantworten.<br />Nicht mit einem Menschen sprechen UND die Notifications auf deiner Watch anschauen.|[LinkedIn](https://lnkd.in/p/ertWFrfc)|
 |14.12.2026|#Aufwachfrage: Wie leicht fängst du Feuer und wie lang brennst du dann üblicherweise?|[LinkedIn](https://lnkd.in/p/ev5ajkaR)|
 |11.12.2026|#Aufwachfrage: Wie sehr traust du dich, im Job cringe zu sein?|[LinkedIn](https://lnkd.in/p/esEAiZMd)|
 |10.12.2026|#Aufwachfrage: Wo in deinem Arbeitsumfeld ist der Funke aus der Zeit der Unternehmensgründung noch spürbar?|[LinkedIn](https://lnkd.in/p/e77gTTPf)|
