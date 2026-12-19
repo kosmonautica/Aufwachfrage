@@ -35,6 +35,7 @@ Feedback und Ideen sehr gerne an Udo via [LinkedIn](https://www.linkedin.com/in/
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
+|19.12.2026|#Aufwachfrage: Welche Newsletter liest du wirklich regelmäßig?|[LinkedIn](https://lnkd.in/p/e9dBMqGU)|
 |18.12.2026|Wie kann man etwas verlieren, ohne Verlust zu spüren?|[LinkedIn](https://lnkd.in/p/es3iThV2)|
 |16.12.2026|#Aufwachfrage: Womit außer Geld würdest du dich für deine Arbeit bezahlen lassen?|[LinkedIn](https://lnkd.in/p/ebG4kqfA)|
 |15.12.2026|[#Aufwachfrage](https://github.com/kosmonautica/Aufwachfrage/issues/new?template=aufwachfrage.yml#Aufwachfrage): Wie gut kannst du Monotasking?<br /><br />Nicht Podcast hören UND gleichzeitig den Abwasch machen.<br />Nicht auf der Toilette sitzen UND lesen.<br />Nicht alleine essen UND die News checken.<br />Nicht ein Dokument schreiben UND gleichzeitig Teams-Nachrichten beantworten.<br />Nicht mit einem Menschen sprechen UND die Notifications auf deiner Watch anschauen.|[LinkedIn](https://lnkd.in/p/ertWFrfc)|
