@@ -35,6 +35,7 @@ Feedback und Ideen sehr gerne an Udo via [LinkedIn](https://www.linkedin.com/in/
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
+|21.12.2026|#Aufwachfrage: Was ist dein Mini-Hack gegen Extremismus und Hetze im Alltag?|[LinkedIn](https://lnkd.in/p/erT68zng)|
 |19.12.2026|#Aufwachfrage: Welche Newsletter liest du wirklich regelmäßig?|[LinkedIn](https://lnkd.in/p/e9dBMqGU)|
 |18.12.2026|Wie kann man etwas verlieren, ohne Verlust zu spüren?|[LinkedIn](https://lnkd.in/p/es3iThV2)|
 |16.12.2026|#Aufwachfrage: Womit außer Geld würdest du dich für deine Arbeit bezahlen lassen?|[LinkedIn](https://lnkd.in/p/ebG4kqfA)|
