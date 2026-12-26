@@ -35,6 +35,7 @@ Feedback und Ideen sehr gerne an Udo via [LinkedIn](https://www.linkedin.com/in/
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
+|26.12.2026|#Aufwachfrage: Was war dein Impuls, am zweiten Weihnachtsfeiertag LinkedIn zu öffnen?|[LinkedIn](https://lnkd.in/p/ex75y5GM)|
 |24.12.2026|#Aufwachfrage: Wer sollte heute mal ein Dankeschön kriegen, weil er oder sie üblicherweise meist verbale Prügel kriegt?|[LinkedIn](https://lnkd.in/p/eUbkHif6)|
 |23.12.2026|#Aufwachfrage: Wie competitive bist du und wie gefällt dir das?|[LinkedIn](https://lnkd.in/p/eBGQ9M5M)|
 |21.12.2026|#Aufwachfrage: Was ist dein Mini-Hack gegen Extremismus und Hetze im Alltag?|[LinkedIn](https://lnkd.in/p/erT68zng)|
