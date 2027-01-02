@@ -35,6 +35,7 @@ Feedback und Ideen sehr gerne an Udo via [LinkedIn](https://www.linkedin.com/in/
 
 |Datum|Aufwachfrage|Thread on X/LinkedIn|
 |---|---|---|
+|02.01.2027|#Aufwachfrage: Kann man einer Aussage zustimmen, ohne eine eigene Position dazu zu haben?|[LinkedIn](https://lnkd.in/p/eU5qGYrh)|
 |30.12.2026|#Aufwachfrage: Wie realisiert (oder gar zelebrierst) du eigene kleine oder große Erfolge?|[LinkedIn](https://lnkd.in/p/emawTEqJ)|
 |29.12.2026|#Aufwachfrage: Welcher Songtext bewirkt etwas bei dir?|[LinkedIn](https://lnkd.in/p/ebaDxNgq)|
 |28.12.2026|#Aufwachfrage: Bei welchen Themen kannst du deinen inneren Klugscheißer nicht unterdrücken?|[LinkedIn](https://lnkd.in/p/evT4u32H)|
